@@ -1,7 +1,13 @@
 # GitHub Pages
 
-The prebuilt map is in `docs/`. In repository Settings → Pages, select Deploy from a branch, choose `main` and `/docs`, then save.
+The prebuilt map is in `docs/index.html`. GitHub Pages publishes the `main` branch's `/docs` folder.
 
-To update the map, run `npm ci` and `npm run build`, then rebuild for Pages with `npx vite build --base=./ --outDir docs`. Commit the updated `docs/` directory to the publishing branch.
+After changing source or schedule data, run:
 
-See README.md for data limitations and local development.
+```bash
+npm ci
+npm test
+npm run pages
+```
+
+Commit the updated `docs/index.html` along with the source changes. Pages will publish the updated file automatically. See README.md for data limitations.
