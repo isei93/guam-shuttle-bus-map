@@ -1,0 +1,107 @@
+{
+  "3": {
+    "lat": "13.5178309",
+    "lon": "144.8066525",
+    "osm_type": "way",
+    "osm_id": 277934901,
+    "display_name": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "4": {
+    "lat": "13.5150749",
+    "lon": "144.8054516",
+    "osm_type": "way",
+    "osm_id": 277934800,
+    "display_name": "Dusit Beach Resort Guam, 1255, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "5": {
+    "lat": "13.5129070",
+    "lon": "144.8048999",
+    "osm_type": "way",
+    "osm_id": 277934859,
+    "display_name": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "6": {
+    "lat": "13.5096479",
+    "lon": "144.8055472",
+    "osm_type": "way",
+    "osm_id": 256252073,
+    "display_name": "Tumon Sands Plaza, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "7": {
+    "lat": "13.5069987",
+    "lon": "144.8005854",
+    "osm_type": "node",
+    "osm_id": 1273177512,
+    "display_name": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "11": {
+    "lat": "13.4971293",
+    "lon": "144.7711549",
+    "osm_type": "way",
+    "osm_id": 856530187,
+    "display_name": "Rihga Royal Laguna Guam Resort, 470, Fahrenholt Avenue, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "13": {
+    "lat": "13.4895317",
+    "lon": "144.7816875",
+    "osm_type": "way",
+    "osm_id": 32226269,
+    "display_name": "Guam Premier Outlets, Tamuning Municipality, Guam, United States"
+  },
+  "17": {
+    "lat": "13.5072728",
+    "lon": "144.8031955",
+    "osm_type": "node",
+    "osm_id": 4889015725,
+    "display_name": "Acanta Mall;Triple Shot Coffee, Tun Jonquin Santos Street, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "19": {
+    "lat": "13.5129070",
+    "lon": "144.8048999",
+    "osm_type": "way",
+    "osm_id": 277934859,
+    "display_name": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "22": {
+    "lat": "13.5204240",
+    "lon": "144.8175227",
+    "osm_type": "way",
+    "osm_id": 32524264,
+    "display_name": "Micronesia Mall, Marine Corps Drive, Dededo Municipality, Tamuning Municipality, Guam, 96912, United States"
+  },
+  "23": {
+    "lat": "13.5178309",
+    "lon": "144.8066525",
+    "osm_type": "way",
+    "osm_id": 277934901,
+    "display_name": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "24": {
+    "lat": "13.5242490",
+    "lon": "144.8040847",
+    "osm_type": "node",
+    "osm_id": 4876063857,
+    "display_name": "The Beach Bar & Grill, Path to Gun Beach, Tamuning Municipality, Guam, 96912, United States"
+  },
+  "25": {
+    "lat": "13.5001249",
+    "lon": "144.7999980",
+    "osm_type": "way",
+    "osm_id": 32528271,
+    "display_name": "Kmart, West Harmon Industrial Park Road, East Harmon, Tamuning Municipality, Guam, 96913, United States"
+  },
+  "flea": {
+    "lat": "13.5148408",
+    "lon": "144.8355250",
+    "osm_type": "way",
+    "osm_id": 32198194,
+    "display_name": "Dededo Flea Market, Marine Corps Drive, Dededo Municipality, Tamuning Municipality, Guam, 96929, United States"
+  },
+  "lovers": {
+    "lat": "13.5353160",
+    "lon": "144.8025120",
+    "osm_type": "node",
+    "osm_id": 2133106594,
+    "display_name": "Two Lovers Leap, Two Lovers Point Road, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+  }
+}
