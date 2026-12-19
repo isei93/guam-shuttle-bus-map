@@ -41,3 +41,29 @@ test('mirrored table examples retain published times',()=>{
  assert.equal(t.calls.find(c=>c.stopId==='red-22').time,'11:33');
  assert.equal(d.trips.find(x=>x.id==='red-lovers-out-0').calls[0].time,'10:15');
 });
+
+test('planning after the last bus rolls over to the next service date',async()=>{
+ const {groupDepartures}=await import('../src/time.ts');
+ const groups=groupDepartures('donki','2026-12-19','22:30',d.trips,d.calendars,d.exceptions);
+ const g=groups.find(x=>x.routeId==='donki-loop');
+ assert.equal(g.next.date,'2026-12-20');
+ assert.equal(g.next.time,'11:00');
+ assert.ok(g.day.some(x=>x.time==='21:45'));
+});
+test('station departures are grouped by route and direction',async()=>{
+ const {groupDepartures}=await import('../src/time.ts');
+ const groups=groupDepartures('red-25','2026-12-20','09:00',d.trips,d.calendars,d.exceptions);
+ const shopping=groups.filter(x=>x.routeId==='red-shopping');
+ assert.ok(shopping.some(x=>x.direction==='stop:red-22'));
+ assert.ok(shopping.some(x=>x.direction==='stop:red-13'));
+ assert.ok(shopping.every(x=>x.day.every(t=>t.date==='2026-12-20')));
+ assert.ok(shopping.every(x=>!x.next||x.next.time>='09:00'));
+});
+test('weekly service and withheld dates are respected when finding the next bus',async()=>{
+ const {groupDepartures}=await import('../src/time.ts');
+ const groups=groupDepartures('red-22','2026-12-24','12:00',d.trips,d.calendars,d.exceptions);
+ const lovers=groups.find(x=>x.routeId==='red-lovers'&&x.direction==='stop:red-lovers');
+ assert.equal(lovers.day.length,0);
+ assert.equal(lovers.next.date,'2026-12-27');
+ assert.equal(lovers.next.time,'10:15');
+});
