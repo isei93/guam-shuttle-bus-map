@@ -1,0 +1,100 @@
+[
+  {
+    "query": "Village of Donki",
+    "result": {
+      "lat": "13.4921888",
+      "lon": "144.7932553",
+      "osm_type": "way",
+      "osm_id": 1329169522,
+      "display_name": "Village of Donki, South Marine Corps Drive, Tamuning, Tamuning Municipality, Guam, 96911, United States"
+    }
+  },
+  {
+    "query": "Hotel Nikko Guam",
+    "result": {
+      "lat": "13.5222277",
+      "lon": "144.8045502",
+      "osm_type": "way",
+      "osm_id": 277935145,
+      "display_name": "Hotel Nikko Guam, 245, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+    }
+  },
+  {
+    "query": "The Tsubaki Tower Guam",
+    "result": {
+      "lat": "13.5214913",
+      "lon": "144.8059738",
+      "osm_type": "node",
+      "osm_id": 9718459192,
+      "display_name": "The Tsubaki Tower, Beach Access, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+    }
+  },
+  {
+    "query": "Lotte Hotel Guam",
+    "result": {
+      "lat": "13.5202813",
+      "lon": "144.8071649",
+      "osm_type": "way",
+      "osm_id": 856517994,
+      "display_name": "Lotte Hotel, 185, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+    }
+  },
+  {
+    "query": "The Westin Resort Guam",
+    "result": {
+      "lat": "13.5178309",
+      "lon": "144.8066525",
+      "osm_type": "way",
+      "osm_id": 277934901,
+      "display_name": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+    }
+  },
+  {
+    "query": "Dusit Beach Resort Guam",
+    "result": null
+  },
+  {
+    "query": "Hyatt Regency Guam",
+    "result": {
+      "lat": "13.5129070",
+      "lon": "144.8048999",
+      "osm_type": "way",
+      "osm_id": 277934859,
+      "display_name": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+    }
+  },
+  {
+    "query": "Tumon Bay Center Guam",
+    "result": null
+  },
+  {
+    "query": "Holiday Resort Guam",
+    "result": {
+      "lat": "13.5069987",
+      "lon": "144.8005854",
+      "osm_type": "node",
+      "osm_id": 1273177512,
+      "display_name": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+    }
+  },
+  {
+    "query": "Pacific Islands Club Guam",
+    "result": {
+      "lat": "13.5028579",
+      "lon": "144.7930797",
+      "osm_type": "way",
+      "osm_id": 149524158,
+      "display_name": "Pacific Islands Club: Oceana Tower I, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+    }
+  },
+  {
+    "query": "Hilton Guam Resort and Spa",
+    "result": {
+      "lat": "13.5059035",
+      "lon": "144.7858046",
+      "osm_type": "way",
+      "osm_id": 289490593,
+      "display_name": "Hilton Guam Resort & Spa, 202, Hilton Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+    }
+  }
+]
