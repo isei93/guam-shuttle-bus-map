@@ -3,7 +3,7 @@ import {createRoot} from 'react-dom/client';
 import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
 import './style.css';
-import {guamParts,activeCalendars,isUpcoming} from './time';
+import {guamParts,groupDepartures,type Departure} from './time';
 import raw from '../data/schedule.json';
 type Stop={id:string;name:string;position:number[]|null;positionStatus:string};
 type Trip={id:string;routeId:string;calendarId:string;calls:{stopId:string;time:string;type:string}[]};
@@ -22,15 +22,20 @@ const routeLabels:Record<Lang,Record<string,string>>={
  ja:{'donki-loop':'ドンキホテルシャトル','red-north':'タモン北回り','red-south':'タモン南回り','red-shopping':'ショッピングモール','red-night':'チャモロビレッジ夜市','red-flea':'フリーマーケット','red-lovers':'恋人岬日曜便'},
  ko:{'donki-loop':'돈키 호텔 셔틀','red-north':'투몬 북행','red-south':'투몬 남행','red-shopping':'쇼핑몰 셔틀','red-night':'차모로 빌리지 야시장','red-flea':'벼룩시장 셔틀','red-lovers':'사랑의 절벽 일요일 셔틀'}
 };
+const plannerText:Record<Lang,{time:string;now:string;nearest:string;groups:string;day:string;next:string;none:string;before:string;allRoutes:string;horizon:string;hotels:string;loop:string;related:string}> = {
+ en:{time:'Departure time · Guam',now:'Use current time',nearest:'Next departure from your selected date and time',groups:'Routes and directions at this stop',day:'All departures on selected date',next:'Next in this direction',none:'No departures found',before:'Earlier than selected time',allRoutes:'Includes all operators and routes serving this stop.',horizon:'Search covers the selected day and the next 14 days.',hotels:'Hotels',loop:'Shopping loop',related:'Other stops at the same approximate landmark'},
+ zh:{time:'出發時間 · 關島',now:'使用目前時間',nearest:'所選日期時間之後的最近班次',groups:'本站各路線及方向',day:'所選日期全部發車時間',next:'此方向下一班',none:'查無班次',before:'早於所選時間',allRoutes:'顯示停靠本站的所有營運商及路線。',horizon:'搜尋所選日期及之後 14 天。',hotels:'飯店',loop:'購物環線',related:'同一地標附近的其他站點'},
+ ja:{time:'出発時刻 · グアム',now:'現在時刻を使用',nearest:'指定日時以降の直近の便',groups:'停留所の路線と行先',day:'指定日の全出発時刻',next:'この方向の次の便',none:'便が見つかりません',before:'指定時刻より前',allRoutes:'この停留所の全運行会社・路線を表示します。',horizon:'指定日とその後14日間を検索します。',hotels:'ホテル',loop:'ショッピング循環',related:'同じ施設付近の別の停留所'},
+ ko:{time:'출발 시각 · 괌',now:'현재 시각 사용',nearest:'선택한 날짜와 시각 이후 가장 가까운 출발',groups:'이 정류장의 노선과 방향',day:'선택한 날짜의 전체 출발',next:'이 방향의 다음 출발',none:'운행 정보를 찾을 수 없습니다',before:'선택한 시각 이전',allRoutes:'이 정류장의 모든 운영사와 노선을 표시합니다.',horizon:'선택한 날짜와 이후 14일을 검색합니다.',hotels:'호텔',loop:'쇼핑 순환',related:'같은 명소 근처의 다른 정류장'}
+};
 function App(){
- const [lang,setLang]=useState<Lang>('en'),[now,setNow]=useState(guamParts),[date,setDate]=useState(guamParts().date),[operator,setOperator]=useState('all'),[route,setRoute]=useState('all'),[selected,setSelected]=useState('donki'),[connections,setConnections]=useState(false);
- const w=words[lang],mapDiv=useRef<HTMLDivElement>(null),map=useRef<L.Map|null>(null),layer=useRef<L.LayerGroup|null>(null);
- useEffect(()=>{const id=setInterval(()=>setNow(guamParts()),15000);return()=>clearInterval(id)},[]);
+ const [lang,setLang]=useState<Lang>('en'),[now,setNow]=useState(guamParts),[date,setDate]=useState(guamParts().date),[time,setTime]=useState(guamParts().time),[followNow,setFollowNow]=useState(true),[operator,setOperator]=useState('all'),[route,setRoute]=useState('all'),[selected,setSelected]=useState('donki'),[connections,setConnections]=useState(false);
+ const p=plannerText[lang],w=words[lang],mapDiv=useRef<HTMLDivElement>(null),map=useRef<L.Map|null>(null),layer=useRef<L.LayerGroup|null>(null);
+ useEffect(()=>{const id=setInterval(()=>{const n=guamParts();setNow(n);if(followNow){setDate(n.date);setTime(n.time)}},15000);return()=>clearInterval(id)},[followNow]);
  useEffect(()=>{if(!mapDiv.current)return;const m=L.map(mapDiv.current).setView([13.51,144.80],13);L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',maxZoom:19}).addTo(m);map.current=m;layer.current=L.layerGroup().addTo(m);return()=>{m.remove();map.current=null}},[]);
  const name=(s:Stop)=>s.id==='donki'||!s.id.startsWith('red-')?donkiLabels[lang][data.stops.findIndex(x=>x.id===s.id)]||s.name:s.name;
  const routeName=(r:Route)=>routeLabels[lang][r.id]||r.name;
- const active=activeCalendars(date,data.calendars,data.exceptions);
- const trips=data.trips.filter(t=>active.includes(t.calendarId)&&data.routes.some(r=>r.id===t.routeId&&(operator==='all'||r.operatorId===operator)&&(route==='all'||r.id===route)));
+ const trips=data.trips.filter(t=>data.routes.some(r=>r.id===t.routeId&&(operator==='all'||r.operatorId===operator)&&(route==='all'||r.id===route)));
  const visible=data.stops.filter(s=>trips.some(t=>t.calls.some(c=>c.stopId===s.id)));
  const stop=visible.find(s=>s.id===selected);
  useEffect(()=>{if(!stop&&visible.length)setSelected(visible[0].id)},[operator,route,date]);
@@ -52,17 +57,30 @@ function App(){
    for(const s of items){const btn=document.createElement('button');btn.textContent=(s.id.startsWith('red-')?'Red · ':'DONKI · ')+name(s);btn.onclick=()=>{setSelected(s.id);marker.closePopup()};box.appendChild(btn)}
    if(items.length===1)marker.on('click',()=>setSelected(items[0].id));else marker.bindPopup(box);marker.bindTooltip(items.map(name).join(' / '));
   }
- },[selected,lang,operator,route,date,connections]);
- const calls=trips.flatMap(t=>t.calls.filter(c=>c.stopId===selected&&c.type==='departure').map(c=>({...c,trip:t}))).sort((a,b)=>a.time.localeCompare(b.time));
- const remaining=calls.filter(c=>isUpcoming(date,c.time,now));
+ },[selected,lang,operator,route,connections]);
+ const groups=groupDepartures(selected,date,time,data.trips,data.calendars,data.exceptions);
+ const next=groups.flatMap(g=>g.next?[g.next]:[]).sort((a,b)=>(a.date+'T'+a.time).localeCompare(b.date+'T'+b.time))[0];
+ function directionName(key:string){if(key==='hotels')return w[19];if(key==='loop')return p.loop;if(key.startsWith('stop:')){const s=data.stops.find(x=>x.id===key.slice(5));return s?name(s):key.slice(5)}return '—'}
+ function departureLabel(d:Departure){return d.date+' · '+d.time}
+ const related=stop?.position?data.stops.filter(s=>s.id!==stop.id&&s.position?.join(',')===stop.position?.join(',')):[];
+ function resetNow(){const n=guamParts();setNow(n);setDate(n.date);setTime(n.time);setFollowNow(true)}
  function changeOperator(v:string){setOperator(v);setRoute('all')}
- function destination(t:Trip){const last=t.calls.at(-1);const s=data.stops.find(x=>x.id===last?.stopId);return t.id.endsWith('-last')?w[19]:s?name(s):'—'}
  function routeFor(id:string){return data.routes.find(r=>r.id===id)}
  return <main><header><div><span className="eyebrow">GUAM · TRANSIT</span><h1>{w[0]}</h1><small>{w[8]} · {now.date} {now.time}</small></div><select aria-label="Language" value={lang} onChange={e=>setLang(e.target.value as Lang)}><option value="en">English</option><option value="zh">繁體中文</option><option value="ja">日本語</option><option value="ko">한국어</option></select></header>
- <section className="filters"><label>{w[1]}<input type="date" value={date} onChange={e=>e.target.value&&setDate(e.target.value)}/></label><label>{w[2]}<select value={operator} onChange={e=>changeOperator(e.target.value)}><option value="all">{w[4]}</option>{data.operators.map(o=><option key={o.id} value={o.id}>{o.name}</option>)}</select></label><label>{w[3]}<select value={route} onChange={e=>{setRoute(e.target.value);setConnections(false)}}><option value="all">{w[4]}</option>{data.routes.filter(r=>operator==='all'||r.operatorId===operator).map(r=><option key={r.id} value={r.id}>{routeName(r)}</option>)}</select></label></section>
+ <section className="filters"><label>{w[1]}<input type="date" value={date} onChange={e=>{if(e.target.value){setFollowNow(false);setDate(e.target.value)}}}/></label><label>{p.time}<input type="time" value={time} onChange={e=>{if(e.target.value){setFollowNow(false);setTime(e.target.value)}}}/></label><button className="reset-time" onClick={resetNow}>{p.now}</button><label>{w[2]}<select value={operator} onChange={e=>changeOperator(e.target.value)}><option value="all">{w[4]}</option>{data.operators.map(o=><option key={o.id} value={o.id}>{o.name}</option>)}</select></label><label>{w[3]}<select value={route} onChange={e=>{setRoute(e.target.value);setConnections(false)}}><option value="all">{w[4]}</option>{data.routes.filter(r=>operator==='all'||r.operatorId===operator).map(r=><option key={r.id} value={r.id}>{routeName(r)}</option>)}</select></label></section>
  {operator!=='donki'&&['2026-12-24','2026-12-25'].includes(date)&&<p className="notice">{{en:'Red Shuttle regular times are withheld for December 24–25 pending Christmas service confirmation.',zh:'12 月 24–25 日的 Red Shuttle 常規班次暫不顯示，請核對聖誕營運公告。',ja:'12月24～25日の通常時刻はクリスマス運行確認のため非表示です。',ko:'12월 24~25일 Red Shuttle 정규 시간은 성탄절 운행 확인을 위해 표시하지 않습니다.'}[lang]}</p>}{operator!=='donki'&&<p className="notice">{w[13]} <a href={data.sources[1].url} target="_blank" rel="noreferrer">{w[18]}</a></p>}
  <section className="workspace"><div className="map" ref={mapDiv}/><aside><h2>{w[5]}</h2><p className="muted">{w[10]}</p>{route!=='all'&&<label><input type="checkbox" checked={connections} onChange={e=>setConnections(e.target.checked)}/> {w[20]}</label>}<div className="stops">{visible.map(s=><button key={s.id} className={selected===s.id?'active':''} onClick={()=>{setSelected(s.id);if(s.position)map.current?.setView(s.position as L.LatLngExpression,15)}}>{name(s)} {!s.position&&<small>· {w[12]}</small>}</button>)}</div></aside></section>
- {stop&&<section className="details"><h2>{name(stop)}</h2><div className="links">{[...new Set(trips.filter(t=>t.calls.some(c=>c.stopId===selected)).map(t=>t.routeId))].map(id=>{const r=routeFor(id);return r?<span key={id} className="badge">{data.operators.find(o=>o.id===r.operatorId)?.name} · {routeName(r)}</span>:null})}</div><h3>{w[6]}</h3><strong className="next">{remaining[0]?.time??'—'}</strong><h3>{w[7]}</h3>{remaining.length?<ul>{remaining.map((c,i)=>{const r=routeFor(c.trip.routeId);return <li key={c.trip.id+i}><b>{c.time}</b><span>{data.operators.find(o=>o.id===r?.operatorId)?.name} · {r&&routeName(r)} · {w[17]} → {destination(c.trip)}{c.trip.id.endsWith('-last')&&<small> · {w[16]}</small>}</span></li>})}</ul>:<p>{w[9]}</p>}</section>}
+ {stop&&<section className="details"><h2>{name(stop)}</h2>
+ <h3>{p.nearest}</h3>{next?<div className="next-card"><strong className="next">{departureLabel(next)}</strong><div>{data.operators.find(o=>o.id===routeFor(next.trip.routeId)?.operatorId)?.name} · {routeName(routeFor(next.trip.routeId)!)} · {w[17]} → {directionName(next.direction)}</div></div>:<p>{p.none}</p>}
+ <p className="muted">{p.horizon}</p>
+ {related.length>0&&<div><h3>{p.related}</h3><div className="links">{related.map(s=><button key={s.id} onClick={()=>{changeOperator('all');setSelected(s.id)}}>{(s.id.startsWith('red-')?'Red · ':'DONKI · ')+name(s)}</button>)}</div></div>}
+ <h3>{p.groups}</h3><p className="muted">{p.allRoutes}</p>
+ <div className="departure-groups">{groups.map(g=>{const r=routeFor(g.routeId);return <article className="departure-group" key={g.routeId+'|'+g.direction}>
+ <h4>{r&&routeName(r)} → {directionName(g.direction)}</h4><small>{data.operators.find(o=>o.id===r?.operatorId)?.name}</small>
+ {g.next&&<p className="group-next">{p.next} · {departureLabel(g.next)}</p>}
+ <p className="muted">{p.day} · {date}</p>
+ {g.day.length?<div className="time-chips">{g.day.map(d=><span key={d.trip.id+'-'+d.callIndex} className={'time-chip '+(d.time<time?'earlier':'')+(g.next?.date===d.date&&g.next?.time===d.time?' upcoming':'')} title={d.time<time?p.before:undefined}>{d.time}{d.trip.id.endsWith('-last')&&<small> · {w[16]}</small>}</span>)}</div>:<p>{p.none}</p>}
+ </article>})}</div></section>}
  <section className="details"><p className="muted">{w[14]} {w[15]}</p><h3>{w[11]}</h3><div className="links">{data.sources.map(s=><a key={s.id} href={s.url} target="_blank" rel="noreferrer">{s.id}</a>)}</div></section></main>
 }
 createRoot(document.getElementById('root')!).render(<App/>);
