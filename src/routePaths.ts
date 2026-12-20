@@ -27,47 +27,47 @@ export type RouteMapAsset={
 // Exact mapping of the user-provided official route map images (JA + EN).
 const ROUTE_MAP_ASSETS:Record<string,RouteMapAsset>={
  'red-north|red-mon-sat':{
-  ja:'/assets/aistudio/image_84015e89.png',
-  en:'/assets/aistudio/image_0593b1a8.png'
+  ja:'./assets/aistudio/image_84015e89.png',
+  en:'./assets/aistudio/image_0593b1a8.png'
  },
  'red-north|red-sun':{
-  ja:'/assets/aistudio/image_6765b71c.png',
-  en:'/assets/aistudio/image_f559332d.png'
+  ja:'./assets/aistudio/image_6765b71c.png',
+  en:'./assets/aistudio/image_f559332d.png'
  },
  'red-south|red-mon-sat':{
-  ja:'/assets/aistudio/image_5d6cee68.png',
-  en:'/assets/aistudio/image_7931130e.png'
+  ja:'./assets/aistudio/image_5d6cee68.png',
+  en:'./assets/aistudio/image_7931130e.png'
  },
  'red-south|red-sun':{
-  ja:'/assets/aistudio/image_d32f246e.png',
-  en:'/assets/aistudio/image_45653a3f.png'
+  ja:'./assets/aistudio/image_d32f246e.png',
+  en:'./assets/aistudio/image_45653a3f.png'
  },
  'red-shopping|red-mon-sat':{
-  ja:'/assets/aistudio/image_1c7e17a0.png',
-  en:'/assets/aistudio/image_d90536e0.png'
+  ja:'./assets/aistudio/image_1c7e17a0.png',
+  en:'./assets/aistudio/image_d90536e0.png'
  },
  'red-shopping|red-sun':{
-  ja:'/assets/aistudio/image_94da4ed2.png',
-  en:'/assets/aistudio/image_76de083b.png'
+  ja:'./assets/aistudio/image_94da4ed2.png',
+  en:'./assets/aistudio/image_76de083b.png'
  },
  'red-night|red-wed':{
-  ja:'/assets/aistudio/image_f808331d.png',
-  en:'/assets/aistudio/image_e50abc04.png'
+  ja:'./assets/aistudio/image_f808331d.png',
+  en:'./assets/aistudio/image_e50abc04.png'
  },
  'red-flea|red-sat':{
-  ja:'/assets/aistudio/image_2bedbbfa.png',
-  en:'/assets/aistudio/image_fc7d65de.png'
+  ja:'./assets/aistudio/image_2bedbbfa.png',
+  en:'./assets/aistudio/image_fc7d65de.png'
  },
  'donki-loop|mon-sat':{
-  en:'/assets/aistudio/image_f319e7e7.png',
+  en:'./assets/aistudio/image_f319e7e7.png',
   isPoster:true
  },
  'donki-loop|sun':{
-  en:'/assets/aistudio/image_f319e7e7.png',
+  en:'./assets/aistudio/image_f319e7e7.png',
   isPoster:true
  },
  'donki-airport|daily':{
-  en:'/assets/aistudio/image_f319e7e7.png',
+  en:'./assets/aistudio/image_f319e7e7.png',
   isPoster:true
  }
 };
