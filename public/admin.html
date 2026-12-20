@@ -1,10 +1,523 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>班次与站点管理</title>
-<style>
-*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#182d39;font:16px system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:20px}header,.bar,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}section{background:white;border:1px solid #d6e1e5;border-radius:12px;padding:18px;margin:14px 0}h1,h2,h3{margin:8px 0}label{display:grid;gap:4px;margin:8px 0;flex:1;min-width:120px}input,select,button,textarea{font:inherit;padding:9px;border:1px solid #aebfc6;border-radius:7px;background:white;color:inherit;min-width:0}button{cursor:pointer}button.primary{background:#176174;color:white}button.danger{color:#a22}a{color:#176174}.note{background:#fff3d5;padding:12px;border-radius:8px}.row>*{min-width:0}.call{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px;margin:6px 0}.tabs button.active{background:#176174;color:white}textarea{width:100%;min-height:220px}.muted{color:#526873}#message{white-space:pre-wrap}@media(max-width:600px){main{padding:10px}.call{grid-template-columns:1fr 1fr}}
-</style></head><body><main><header><div><small>GUAM · TRANSIT</small><h1>班次与站点管理</h1></div><a href="./">返回地图</a></header>
-<p class="note">在 GitHub Pages 上，修改保存在当前浏览器的草稿中。下载 JSON 后更新项目的 data/schedule.json 并重新发布。使用本地管理服务时，可以直接保存到项目文件。</p>
-<div class="bar"><button id="save" class="primary">保存草稿</button><button id="publish">保存到本地服务</button><button id="export">下载 JSON</button><label>导入 JSON<input id="import" type="file" accept=".json,application/json"></label><button id="reset">重新加载原始数据</button></div>
-<p id="message" role="status"></p>
-<div class="bar tabs" id="tabs"></div><section id="editor"></section>
-</main><script type="module" src="./admin.js"></script></body></html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>班次与站点管理 · 关岛接驳巴士</title>
+  <style>
+    :root {
+      --bg: #f4f6f7;
+      --surface: #ffffff;
+      --subtle: #f8fafb;
+      --border: #d6e1e5;
+      --border-strong: #b9c9cf;
+      --text: #162630;
+      --muted: #526873;
+      --dim: #7b8f99;
+      --teal: #146072;
+      --teal-soft: #edf5f7;
+      --teal-border: #b8d7df;
+      --red: #c83d36;
+      --red-soft: #fdf1f0;
+      --red-border: #f0c9c6;
+      --warn-bg: #fff6e5;
+      --warn-border: #f0d7a3;
+      --warn-text: #8c4d00;
+      --ok-bg: #eaf7f1;
+      --ok-border: #a9dec5;
+      --ok-text: #0f6b4a;
+      --radius: 12px;
+      --radius-sm: 8px;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 14px/1.5 system-ui, -apple-system, 'PingFang SC', 'Microsoft YaHei', sans-serif;
+    }
+    main {
+      max-width: 1380px;
+      margin: 0 auto;
+      padding: 18px 20px 48px;
+    }
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 12px;
+    }
+    header small {
+      color: var(--muted);
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      font-size: 11px;
+    }
+    h1 { margin: 2px 0 0; font-size: 22px; }
+    h2 { margin: 0 0 10px; font-size: 18px; }
+    h3 { margin: 0 0 8px; font-size: 15px; }
+    a { color: var(--teal); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    .back-link {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+    }
+    .note {
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      color: var(--warn-text);
+      padding: 10px 14px;
+      border-radius: var(--radius-sm);
+      margin: 0 0 12px;
+      font-size: 13px;
+    }
+    .bar {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+      flex-wrap: wrap;
+    }
+    .row {
+      display: flex;
+      gap: 12px;
+      align-items: flex-end;
+      flex-wrap: wrap;
+      margin-bottom: 10px;
+    }
+    .card, section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px 18px;
+      margin: 12px 0;
+      box-shadow: 0 1px 2px rgba(22, 38, 48, 0.04);
+    }
+    label.field {
+      display: grid;
+      gap: 4px;
+      flex: 1;
+      min-width: 140px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--muted);
+    }
+    input, select, button, textarea {
+      font: inherit;
+      padding: 7px 10px;
+      border: 1px solid var(--border-strong);
+      border-radius: var(--radius-sm);
+      background: var(--surface);
+      color: var(--text);
+      min-width: 0;
+    }
+    input[type="file"] { font-size: 12px; padding: 4px 6px; }
+    button {
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 13px;
+      white-space: nowrap;
+      transition: background-color 140ms ease, border-color 140ms ease;
+    }
+    button:hover:not(:disabled) {
+      background: var(--subtle);
+      border-color: var(--muted);
+    }
+    button.primary {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+    }
+    button.primary:hover { background: #104e5c; border-color: #104e5c; }
+    button.danger { color: var(--red); border-color: var(--red-border); }
+    button.danger:hover { background: var(--red-soft); border-color: var(--red); }
+    button.mini {
+      padding: 4px 8px;
+      font-size: 12px;
+      border-radius: 6px;
+    }
+    .import-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+    .import-label:hover { background: var(--subtle); }
+    .import-label input { display: none; }
+    #message {
+      margin: 10px 0 0;
+      padding: 9px 12px;
+      border-radius: var(--radius-sm);
+      border: 1px solid transparent;
+      white-space: pre-wrap;
+      font-size: 13px;
+      min-height: 20px;
+    }
+    #message.info { background: var(--teal-soft); border-color: var(--teal-border); color: var(--text); }
+    #message.ok { background: var(--ok-bg); border-color: var(--ok-border); color: var(--ok-text); }
+    #message.err { background: var(--red-soft); border-color: var(--red-border); color: var(--red); }
+    #message.warn { background: var(--warn-bg); border-color: var(--warn-border); color: var(--warn-text); }
+    .tabs {
+      display: inline-flex;
+      background: #e9eef0;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 3px;
+      gap: 3px;
+      margin-top: 8px;
+      flex-wrap: wrap;
+    }
+    .tabs button {
+      border: none;
+      background: transparent;
+      color: var(--muted);
+      padding: 7px 14px;
+      border-radius: 7px;
+    }
+    .tabs button.active {
+      background: var(--surface);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(22, 38, 48, 0.1);
+    }
+    /* Step cards for Excel timetable manager */
+    .step-box {
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--subtle);
+      padding: 12px 14px;
+      margin-bottom: 12px;
+    }
+    .step-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 8px;
+      flex-wrap: wrap;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 22px;
+      height: 22px;
+      border-radius: 999px;
+      background: var(--teal);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 700;
+      flex-shrink: 0;
+    }
+    .step-title {
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .step-hint {
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .pill-group {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+      align-items: center;
+    }
+    .pill-btn {
+      border: 1px solid var(--border-strong);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 8px;
+      padding: 6px 12px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .pill-btn.active {
+      background: var(--teal);
+      border-color: var(--teal);
+      color: #fff;
+    }
+    .pill-btn.red.active {
+      background: var(--red);
+      border-color: var(--red);
+    }
+    .weekday-grid {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      align-items: center;
+      margin: 6px 0;
+    }
+    .day-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 11px;
+      border: 1px solid var(--border-strong);
+      border-radius: 8px;
+      background: var(--surface);
+      cursor: pointer;
+      font-size: 13px;
+      font-weight: 600;
+      user-select: none;
+    }
+    .day-check.checked {
+      background: var(--teal-soft);
+      border-color: var(--teal);
+      color: var(--teal);
+    }
+    .day-check input {
+      margin: 0;
+      width: 15px;
+      height: 15px;
+      accent-color: var(--teal);
+    }
+    .shared-note {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 8px;
+      font-size: 12px;
+      color: var(--warn-text);
+      background: var(--warn-bg);
+      border: 1px solid var(--warn-border);
+      border-radius: 7px;
+      padding: 6px 10px;
+    }
+    .sheet-toolbar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin: 10px 0;
+    }
+    .interval-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .interval-box input {
+      width: 56px;
+      padding: 4px 6px;
+      text-align: center;
+      font-variant-numeric: tabular-nums;
+    }
+    .sheet-wrap {
+      overflow: auto;
+      max-height: 68vh;
+      border: 1px solid var(--border-strong);
+      border-radius: 10px;
+      background: var(--surface);
+    }
+    table.sheet {
+      width: max-content;
+      min-width: 100%;
+      border-collapse: separate;
+      border-spacing: 0;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+    }
+    table.sheet th, table.sheet td {
+      border-right: 1px solid #e3eaed;
+      border-bottom: 1px solid #e3eaed;
+      padding: 0;
+      vertical-align: middle;
+    }
+    table.sheet thead th {
+      position: sticky;
+      top: 0;
+      z-index: 3;
+      background: #eef3f5;
+      color: var(--text);
+      font-weight: 700;
+      padding: 6px 6px;
+      text-align: center;
+      min-width: 82px;
+      border-bottom: 2px solid var(--border-strong);
+    }
+    table.sheet thead th.sticky-col {
+      left: 0;
+      z-index: 5;
+      text-align: left;
+      padding: 8px 10px;
+      min-width: 248px;
+      max-width: 280px;
+      border-right: 2px solid var(--border-strong);
+    }
+    table.sheet tbody th.sticky-col {
+      position: sticky;
+      left: 0;
+      z-index: 2;
+      background: #fbfcfd;
+      padding: 4px 8px;
+      min-width: 248px;
+      max-width: 280px;
+      border-right: 2px solid var(--border-strong);
+      text-align: left;
+    }
+    .trip-col-head {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+    }
+    .trip-del-btn {
+      border: none;
+      background: transparent;
+      color: var(--dim);
+      padding: 1px 4px;
+      font-size: 13px;
+      line-height: 1;
+      border-radius: 4px;
+    }
+    .trip-del-btn:hover { color: var(--red); background: var(--red-soft); }
+    .stop-cell-ctrl {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .stop-badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 24px;
+      height: 22px;
+      padding: 0 4px;
+      border-radius: 5px;
+      font-size: 11px;
+      font-weight: 700;
+      background: var(--teal-soft);
+      color: var(--teal);
+      flex-shrink: 0;
+    }
+    .stop-badge.red {
+      background: var(--red-soft);
+      color: var(--red);
+    }
+    .stop-select-inline {
+      flex: 1;
+      min-width: 120px;
+      padding: 4px 6px;
+      font-size: 12px;
+      border-color: #d3dde2;
+    }
+    .row-act-btn {
+      border: none;
+      background: transparent;
+      color: var(--dim);
+      padding: 2px 4px;
+      font-size: 12px;
+      line-height: 1;
+      border-radius: 4px;
+    }
+    .row-act-btn:hover { color: var(--text); background: #e8eef0; }
+    .row-act-btn.del:hover { color: var(--red); background: var(--red-soft); }
+    .cell-input {
+      width: 100%;
+      min-width: 78px;
+      height: 34px;
+      border: none;
+      border-radius: 0;
+      padding: 4px 6px;
+      text-align: center;
+      font-size: 13px;
+      font-variant-numeric: tabular-nums;
+      background: transparent;
+      outline: none;
+    }
+    .cell-input::placeholder { color: #c4cfd4; }
+    .cell-input:focus {
+      background: #e9f4f7;
+      box-shadow: inset 0 0 0 2px var(--teal);
+      position: relative;
+      z-index: 1;
+    }
+    .cell-input.invalid {
+      background: #fdecec;
+      color: var(--red);
+      box-shadow: inset 0 0 0 2px var(--red);
+    }
+    table.sheet tbody tr:hover td { background: #f8fbfc; }
+    table.sheet tbody tr:hover th.sticky-col { background: #f1f6f8; }
+    .paste-drawer {
+      border: 1px solid var(--teal-border);
+      background: var(--teal-soft);
+      border-radius: 10px;
+      padding: 12px;
+      margin: 10px 0;
+    }
+    .paste-drawer textarea {
+      width: 100%;
+      min-height: 120px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 12px;
+      margin: 8px 0;
+    }
+    .sheet-help {
+      margin: 8px 0 0;
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .muted { color: var(--muted); font-size: 12px; }
+    .empty-box {
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      border: 1px dashed var(--border-strong);
+      border-radius: 10px;
+      background: var(--subtle);
+    }
+    @media (max-width: 720px) {
+      main { padding: 12px 10px 36px; }
+      section { padding: 12px; }
+      table.sheet thead th.sticky-col,
+      table.sheet tbody th.sticky-col {
+        min-width: 170px;
+        max-width: 190px;
+      }
+      .stop-select-inline { min-width: 90px; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div>
+        <small>GUAM · SHUTTLE MANAGER</small>
+        <h1>班次与站点管理</h1>
+      </div>
+      <a class="back-link" href="./">← 返回地图与时刻表</a>
+    </header>
+
+    <p class="note">
+      提示：修改后请点击「保存到本地服务」（本地/开发环境直接写入项目文件，自动备份旧版），或点击「下载 JSON」更新项目的 <code>data/schedule.json</code>。浏览器草稿仅保存在当前设备。
+    </p>
+
+    <div class="bar">
+      <button id="save" class="primary">保存草稿</button>
+      <button id="publish">保存到本地服务</button>
+      <button id="export">下载 JSON</button>
+      <label class="import-label">导入 JSON<input id="import" type="file" accept=".json,application/json"></label>
+      <button id="reset">重新加载原始数据</button>
+    </div>
+
+    <p id="message" role="status"></p>
+
+    <div class="tabs" id="tabs"></div>
+    <section id="editor"></section>
+  </main>
+
+  <script type="module" src="./admin.js"></script>
+</body>
+</html>

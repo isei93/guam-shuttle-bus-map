@@ -1,7 +1,10 @@
+export const GUAM_TIMEZONE='Pacific/Guam';
+
 export function guamParts(date=new Date()){
- const p=new Intl.DateTimeFormat('en-CA',{timeZone:'Pacific/Guam',year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date);
+ const p=new Intl.DateTimeFormat('en-CA',{timeZone:GUAM_TIMEZONE,year:'numeric',month:'2-digit',day:'2-digit',hour:'2-digit',minute:'2-digit',hourCycle:'h23'}).formatToParts(date);
  const v=(k:string)=>p.find(x=>x.type===k)?.value??'';
- return {date:v('year')+'-'+v('month')+'-'+v('day'),time:v('hour')+':'+v('minute')};
+ const hour=v('hour')==='24'?'00':v('hour');
+ return {date:v('year')+'-'+v('month')+'-'+v('day'),time:hour+':'+v('minute')};
 }
 export function activeCalendars(date:string,calendars:{id:string;days:number[];startDate?:string;endDate?:string}[],exceptions:{date:string;calendarId:string;active:boolean}[]){
  const day=new Date(date+'T12:00:00Z').getUTCDay();

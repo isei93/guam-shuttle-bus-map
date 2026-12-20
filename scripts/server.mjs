@@ -24,4 +24,4 @@ const server=http.createServer(async(req,res)=>{
   const content=await fs.readFile(target);res.writeHead(200,{'Content-Type':types[path.extname(target)]||'application/octet-stream'});res.end(req.method==='HEAD'?undefined:content);
  }catch{json(res,404,{error:'文件不存在或服务暂时无法读取'})}
 });
-server.listen(Number(process.env.PORT||3000),'127.0.0.1',()=>console.log('地图与管理服务已启动 http://127.0.0.1:'+(process.env.PORT||3000)));
+server.listen(Number(process.env.PORT||3000),'0.0.0.0',()=>console.log('地图与管理服务已启动 http://0.0.0.0:'+(process.env.PORT||3000)));
