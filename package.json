@@ -8,8 +8,9 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview --host 0.0.0.0",
     "test": "node --experimental-strip-types --test scripts/*.test.mjs",
-    "generate": "node scripts/generate.mjs",
-    "pages": "node scripts/build-pages.mjs"
+    "generate": "node scripts/generate.mjs && node scripts/enrich.cjs",
+    "pages": "node scripts/build-pages.mjs",
+    "start": "node scripts/server.mjs"
   },
   "dependencies": {
     "react": "^18.3.1",
