@@ -11,3 +11,6 @@ html=html.replace(/<script[^>]*src="([^"]+)"[^>]*><\/script>/g,(_,src)=>'<script
 html=html.replace(/<link[^>]*href="([^"]+\.css)"[^>]*>/g,(_,href)=>'<style>'+fs.readFileSync(path.join(dist,href),'utf8')+'</style>');
 fs.mkdirSync(path.join(root,'docs'),{recursive:true});
 fs.writeFileSync(path.join(root,'docs/index.html'),html);
+
+for(const name of ['admin.html','admin.js','data-validation.js'])fs.copyFileSync(path.join(root,'public',name),path.join(root,'docs',name));
+fs.copyFileSync(path.join(root,'data/schedule.json'),path.join(root,'docs/schedule.json'));
