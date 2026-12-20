@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>班次与站点管理</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f6;color:#182d39;font:16px system-ui,sans-serif}main{max-width:1050px;margin:auto;padding:20px}header,.bar,.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}section{background:white;border:1px solid #d6e1e5;border-radius:12px;padding:18px;margin:14px 0}h1,h2,h3{margin:8px 0}label{display:grid;gap:4px;margin:8px 0;flex:1;min-width:120px}input,select,button,textarea{font:inherit;padding:9px;border:1px solid #aebfc6;border-radius:7px;background:white;color:inherit;min-width:0}button{cursor:pointer}button.primary{background:#176174;color:white}button.danger{color:#a22}a{color:#176174}.note{background:#fff3d5;padding:12px;border-radius:8px}.row>*{min-width:0}.call{display:grid;grid-template-columns:2fr 1fr 1fr auto;gap:8px;margin:6px 0}.tabs button.active{background:#176174;color:white}textarea{width:100%;min-height:220px}.muted{color:#526873}#message{white-space:pre-wrap}@media(max-width:600px){main{padding:10px}.call{grid-template-columns:1fr 1fr}}
+</style></head><body><main><header><div><small>GUAM · TRANSIT</small><h1>班次与站点管理</h1></div><a href="./">返回地图</a></header>
+<p class="note">在 GitHub Pages 上，修改保存在当前浏览器的草稿中。下载 JSON 后更新项目的 data/schedule.json 并重新发布。使用本地管理服务时，可以直接保存到项目文件。</p>
+<div class="bar"><button id="save" class="primary">保存草稿</button><button id="publish">保存到本地服务</button><button id="export">下载 JSON</button><label>导入 JSON<input id="import" type="file" accept=".json,application/json"></label><button id="reset">重新加载原始数据</button></div>
+<p id="message" role="status"></p>
+<div class="bar tabs" id="tabs"></div><section id="editor"></section>
+</main><script type="module" src="./admin.js"></script></body></html>
