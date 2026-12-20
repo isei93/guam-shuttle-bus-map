@@ -25,6 +25,16 @@
     {
       "id": "red-official-home",
       "url": "https://guamredshuttle.com/?lng=en-US"
+    },
+    {
+      "id": "red-japanese-pdf",
+      "url": "https://www.coconuts-shin.com/pg/guam/lamlam/timetable_jp.pdf",
+      "status": "third-party-mirror"
+    },
+    {
+      "id": "red-english-pdf",
+      "url": "https://coconuts-shin.com/pg/guam/lamlam/timetable_en.pdf",
+      "status": "third-party-mirror"
     }
   ],
   "operators": [
@@ -89,6 +99,18 @@
         6
       ],
       "startDate": "2026-09-01"
+    },
+    {
+      "id": "daily",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
     }
   ],
   "routes": [
@@ -146,6 +168,14 @@
       "status": "mirror-provisional",
       "direction": "Two Lovers Point / Micronesia Mall",
       "sourceId": "red-pdf-mirror"
+    },
+    {
+      "id": "donki-airport",
+      "operatorId": "donki",
+      "name": "DONKI airport shuttle",
+      "direction": "Guam International Airport",
+      "sourceId": "donki-access",
+      "status": "service-window"
     }
   ],
   "stops": [
@@ -161,6 +191,13 @@
         "osmType": "way",
         "osmId": 1329169522,
         "displayName": "Village of Donki, South Marine Corps Drive, Tamuning, Tamuning Municipality, Guam, 96911, United States"
+      },
+      "names": {
+        "zh-CN": "唐吉诃德村",
+        "zh-TW": "唐吉訶德村",
+        "en": "Village of DONKI",
+        "ja": "ドンキ村",
+        "ko": "돈키 빌리지"
       }
     },
     {
@@ -175,6 +212,13 @@
         "osmType": "way",
         "osmId": 277935145,
         "displayName": "Hotel Nikko Guam, 245, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "日航酒店",
+        "zh-TW": "日航飯店",
+        "en": "Hotel Nikko",
+        "ja": "ホテル日航",
+        "ko": "호텔 닛코"
       }
     },
     {
@@ -189,6 +233,13 @@
         "osmType": "node",
         "osmId": 9718459192,
         "displayName": "The Tsubaki Tower, Beach Access, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "椿塔酒店",
+        "zh-TW": "椿塔飯店",
+        "en": "The Tsubaki Tower",
+        "ja": "ツバキタワー",
+        "ko": "츠바키 타워"
       }
     },
     {
@@ -203,6 +254,13 @@
         "osmType": "way",
         "osmId": 856517994,
         "displayName": "Lotte Hotel, 185, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "乐天酒店",
+        "zh-TW": "樂天飯店",
+        "en": "Lotte Hotel",
+        "ja": "ロッテホテル",
+        "ko": "롯데 호텔"
       }
     },
     {
@@ -217,13 +275,27 @@
         "osmType": "way",
         "osmId": 277934901,
         "displayName": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "威斯汀酒店",
+        "zh-TW": "威斯汀飯店",
+        "en": "Westin",
+        "ja": "ウェスティン",
+        "ko": "웨스틴"
       }
     },
     {
       "id": "dusit",
       "name": "Dusit Place",
       "position": null,
-      "positionStatus": "unverified"
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "杜喜广场",
+        "zh-TW": "杜喜廣場",
+        "en": "Dusit Place",
+        "ja": "デュシットプレイス",
+        "ko": "두짓 플레이스"
+      }
     },
     {
       "id": "hyatt",
@@ -237,13 +309,27 @@
         "osmType": "way",
         "osmId": 277934859,
         "displayName": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "凯悦酒店",
+        "zh-TW": "凱悅飯店",
+        "en": "Hyatt Regency",
+        "ja": "ハイアットリージェンシー",
+        "ko": "하얏트 리젠시"
       }
     },
     {
       "id": "tumon-bay",
       "name": "Tumon Bay Center",
       "position": null,
-      "positionStatus": "unverified"
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "杜梦湾中心",
+        "zh-TW": "杜夢灣中心",
+        "en": "Tumon Bay Center",
+        "ja": "タモンベイセンター",
+        "ko": "투몬 베이 센터"
+      }
     },
     {
       "id": "holiday",
@@ -257,6 +343,13 @@
         "osmType": "node",
         "osmId": 1273177512,
         "displayName": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "假日度假村",
+        "zh-TW": "假日度假村",
+        "en": "Holiday Resort",
+        "ja": "ホリデーリゾート",
+        "ko": "홀리데이 리조트"
       }
     },
     {
@@ -271,6 +364,13 @@
         "osmType": "way",
         "osmId": 149524158,
         "displayName": "Pacific Islands Club: Oceana Tower I, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "太平洋岛屿俱乐部",
+        "zh-TW": "太平洋島嶼俱樂部",
+        "en": "Pacific Islands Club",
+        "ja": "パシフィックアイランドクラブ",
+        "ko": "퍼시픽 아일랜즈 클럽"
       }
     },
     {
@@ -285,6 +385,13 @@
         "osmType": "way",
         "osmId": 289490593,
         "displayName": "Hilton Guam Resort & Spa, 202, Hilton Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "希尔顿酒店",
+        "zh-TW": "希爾頓飯店",
+        "en": "Hilton Guam",
+        "ja": "ヒルトングアム",
+        "ko": "힐튼 괌"
       }
     },
     {
@@ -299,6 +406,13 @@
         "osmType": "way",
         "osmId": 277935145,
         "displayName": "Hotel Nikko Guam, 245, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "日航酒店",
+        "zh-TW": "日航飯店",
+        "en": "Hotel Nikko",
+        "ja": "ホテル日航",
+        "ko": "호텔 닛코"
       }
     },
     {
@@ -313,6 +427,13 @@
         "osmType": "way",
         "osmId": 856517994,
         "displayName": "Lotte Hotel, 185, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "关岛乐天酒店",
+        "zh-TW": "關島樂天飯店",
+        "en": "Lotte Hotel Guam",
+        "ja": "ロッテホテルグアム",
+        "ko": "롯데 호텔 괌"
       }
     },
     {
@@ -327,6 +448,13 @@
         "osmType": "way",
         "osmId": 277934901,
         "displayName": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "威斯汀 / 礁石酒店",
+        "zh-TW": "威斯汀 / 礁石飯店",
+        "en": "Westin / Reef Hotel",
+        "ja": "ウェスティン / リーフホテル",
+        "ko": "웨스틴 / 리프 호텔"
       }
     },
     {
@@ -341,6 +469,13 @@
         "osmType": "way",
         "osmId": 277934800,
         "displayName": "Dusit Beach Resort Guam, 1255, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "杜喜海滩 / 杜喜广场",
+        "zh-TW": "杜喜海灘 / 杜喜廣場",
+        "en": "Dusit Beach / Dusit Place Tumon Bay",
+        "ja": "デュシットビーチ / デュシットプレイス",
+        "ko": "두짓 비치 / 두짓 플레이스"
       }
     },
     {
@@ -355,6 +490,13 @@
         "osmType": "way",
         "osmId": 277934859,
         "displayName": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "Sandcastle / 凯悦酒店",
+        "zh-TW": "Sandcastle / 凱悅飯店",
+        "en": "Sandcastle / Hyatt Regency",
+        "ja": "サンドキャッスル / ハイアット",
+        "ko": "샌드캐슬 / 하얏트"
       }
     },
     {
@@ -369,6 +511,13 @@
         "osmType": "way",
         "osmId": 256252073,
         "displayName": "Tumon Sands Plaza, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "杜梦金沙广场对面",
+        "zh-TW": "杜夢金沙廣場對面",
+        "en": "Across Tumon Sands Plaza",
+        "ja": "タモンサンズプラザ向かい",
+        "ko": "투몬 샌즈 플라자 건너편"
       }
     },
     {
@@ -383,6 +532,13 @@
         "osmType": "node",
         "osmId": 1273177512,
         "displayName": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "假日度假村 / 皇冠假日",
+        "zh-TW": "假日度假村 / 皇冠假日",
+        "en": "Holiday Resort / Crowne Plaza",
+        "ja": "ホリデーリゾート / クラウンプラザ",
+        "ko": "홀리데이 리조트 / 크라운 플라자"
       }
     },
     {
@@ -397,13 +553,27 @@
         "osmType": "way",
         "osmId": 149524158,
         "displayName": "Pacific Islands Club: Oceana Tower I, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "太平洋岛屿俱乐部",
+        "zh-TW": "太平洋島嶼俱樂部",
+        "en": "Pacific Islands Club",
+        "ja": "パシフィックアイランドクラブ",
+        "ko": "퍼시픽 아일랜즈 클럽"
       }
     },
     {
       "id": "red-9",
       "name": "Ypao Park / Guam Visitors Bureau",
       "position": null,
-      "positionStatus": "unverified"
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "伊帕欧公园 / 关岛游客局",
+        "zh-TW": "伊帕歐公園 / 關島遊客局",
+        "en": "Ypao Park / Guam Visitors Bureau",
+        "ja": "イパオ公園 / グアム政府観光局",
+        "ko": "이파오 공원 / 괌 관광청"
+      }
     },
     {
       "id": "red-10",
@@ -417,6 +587,13 @@
         "osmType": "way",
         "osmId": 289490593,
         "displayName": "Hilton Guam Resort & Spa, 202, Hilton Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "关岛希尔顿",
+        "zh-TW": "關島希爾頓",
+        "en": "Hilton Guam",
+        "ja": "ヒルトングアム",
+        "ko": "힐튼 괌"
       }
     },
     {
@@ -431,13 +608,27 @@
         "osmType": "way",
         "osmId": 856530187,
         "displayName": "Rihga Royal Laguna Guam Resort, 470, Fahrenholt Avenue, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "皇家拉古纳丽嘉酒店",
+        "zh-TW": "皇家拉古納麗嘉飯店",
+        "en": "Rihga Royal Laguna",
+        "ja": "リーガロイヤルラグーナ",
+        "ko": "리가 로얄 라구나"
       }
     },
     {
       "id": "red-12",
       "name": "Hoshino Resorts Risonare Guam",
       "position": null,
-      "positionStatus": "unverified"
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "星野度假村关岛里索纳雷",
+        "zh-TW": "星野度假村關島里索納雷",
+        "en": "Hoshino Resorts Risonare Guam",
+        "ja": "星野リゾート リゾナーレグアム",
+        "ko": "호시노 리조트 리조나레 괌"
+      }
     },
     {
       "id": "red-13",
@@ -451,6 +642,13 @@
         "osmType": "way",
         "osmId": 32226269,
         "displayName": "Guam Premier Outlets, Tamuning Municipality, Guam, United States"
+      },
+      "names": {
+        "zh-CN": "关岛奥特莱斯",
+        "zh-TW": "關島暢貨中心",
+        "en": "Guam Premier Outlets",
+        "ja": "グアムプレミアアウトレット",
+        "ko": "괌 프리미어 아울렛"
       }
     },
     {
@@ -465,6 +663,13 @@
         "osmType": "way",
         "osmId": 149524158,
         "displayName": "Pacific Islands Club: Oceana Tower I, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "太平洋岛屿俱乐部对面",
+        "zh-TW": "太平洋島嶼俱樂部對面",
+        "en": "Across Pacific Island Club",
+        "ja": "PIC向かい",
+        "ko": "PIC 건너편"
       }
     },
     {
@@ -479,6 +684,13 @@
         "osmType": "node",
         "osmId": 1273177512,
         "displayName": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "假日度假村 / 皇冠假日对面",
+        "zh-TW": "假日度假村 / 皇冠假日對面",
+        "en": "Across Holiday Resort / Crowne Plaza",
+        "ja": "ホリデーリゾート / クラウンプラザ向かい",
+        "ko": "홀리데이 리조트 / 크라운 플라자 건너편"
       }
     },
     {
@@ -493,6 +705,13 @@
         "osmType": "node",
         "osmId": 4889015725,
         "displayName": "Acanta Mall;Triple Shot Coffee, Tun Jonquin Santos Street, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "Acanta 商场 / 大广场",
+        "zh-TW": "Acanta 商場 / 大廣場",
+        "en": "Acanta Mall / Grand Plaza",
+        "ja": "アカンタモール / グランドプラザ",
+        "ko": "아칸타 몰 / 그랜드 플라자"
       }
     },
     {
@@ -507,13 +726,27 @@
         "osmType": "way",
         "osmId": 277934859,
         "displayName": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "凯悦酒店对面",
+        "zh-TW": "凱悅飯店對面",
+        "en": "Across Hyatt Regency",
+        "ja": "ハイアット向かい",
+        "ko": "하얏트 건너편"
       }
     },
     {
       "id": "red-21",
       "name": "JP Superstore",
       "position": null,
-      "positionStatus": "unverified"
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "JP 百货",
+        "zh-TW": "JP 百貨",
+        "en": "JP Superstore",
+        "ja": "JPスーパーストア",
+        "ko": "JP 슈퍼스토어"
+      }
     },
     {
       "id": "red-22",
@@ -527,6 +760,13 @@
         "osmType": "way",
         "osmId": 32524264,
         "displayName": "Micronesia Mall, Marine Corps Drive, Dededo Municipality, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "密克罗尼西亚购物中心",
+        "zh-TW": "密克羅尼西亞購物中心",
+        "en": "Micronesia Mall",
+        "ja": "マイクロネシアモール",
+        "ko": "마이크로네시아 몰"
       }
     },
     {
@@ -541,6 +781,13 @@
         "osmType": "way",
         "osmId": 277934901,
         "displayName": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "威斯汀 / 太平洋广场对面",
+        "zh-TW": "威斯汀 / 太平洋廣場對面",
+        "en": "Across Westin / Pacific Place",
+        "ja": "ウェスティン / パシフィックプレイス向かい",
+        "ko": "웨스틴 / 퍼시픽 플레이스 건너편"
       }
     },
     {
@@ -555,6 +802,13 @@
         "osmType": "node",
         "osmId": 4876063857,
         "displayName": "The Beach Bar & Grill, Path to Gun Beach, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "The Beach",
+        "zh-TW": "The Beach",
+        "en": "The Beach",
+        "ja": "ザ・ビーチ",
+        "ko": "더 비치"
       }
     },
     {
@@ -569,6 +823,13 @@
         "osmType": "way",
         "osmId": 32528271,
         "displayName": "Kmart, West Harmon Industrial Park Road, East Harmon, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "Kmart 超市",
+        "zh-TW": "Kmart 超市",
+        "en": "Kmart",
+        "ja": "Kマート",
+        "ko": "K마트"
       }
     },
     {
@@ -583,6 +844,13 @@
         "osmType": "way",
         "osmId": 1329169522,
         "displayName": "Village of Donki, South Marine Corps Drive, Tamuning, Tamuning Municipality, Guam, 96911, United States"
+      },
+      "names": {
+        "zh-CN": "关岛唐吉诃德",
+        "zh-TW": "關島唐吉訶德",
+        "en": "Don Don Donki Guam",
+        "ja": "ドンドンドンキグアム",
+        "ko": "돈돈돈키 괌"
       }
     },
     {
@@ -597,13 +865,27 @@
         "osmType": "node",
         "osmId": 9718459192,
         "displayName": "The Tsubaki Tower, Beach Access, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "椿塔酒店",
+        "zh-TW": "椿塔飯店",
+        "en": "The Tsubaki Tower",
+        "ja": "ツバキタワー",
+        "ko": "츠바키 타워"
       }
     },
     {
       "id": "red-market",
       "name": "Chamorro Village",
       "position": null,
-      "positionStatus": "unverified"
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "查莫洛村",
+        "zh-TW": "查莫洛村",
+        "en": "Chamorro Village",
+        "ja": "チャモロビレッジ",
+        "ko": "차모로 빌리지"
+      }
     },
     {
       "id": "red-flea",
@@ -617,6 +899,13 @@
         "osmType": "way",
         "osmId": 32198194,
         "displayName": "Dededo Flea Market, Marine Corps Drive, Dededo Municipality, Tamuning Municipality, Guam, 96929, United States"
+      },
+      "names": {
+        "zh-CN": "迪德多跳蚤市场",
+        "zh-TW": "迪德多跳蚤市場",
+        "en": "Dededo Flea Market",
+        "ja": "デデド朝市",
+        "ko": "데데도 벼룩시장"
       }
     },
     {
@@ -631,6 +920,26 @@
         "osmType": "node",
         "osmId": 2133106594,
         "displayName": "Two Lovers Leap, Two Lovers Point Road, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "恋人岬",
+        "zh-TW": "戀人岬",
+        "en": "Two Lovers Point",
+        "ja": "恋人岬",
+        "ko": "사랑의 절벽"
+      }
+    },
+    {
+      "id": "airport",
+      "name": "Guam International Airport",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "关岛国际机场",
+        "zh-TW": "關島國際機場",
+        "en": "Guam International Airport",
+        "ja": "グアム国際空港",
+        "ko": "괌 국제공항"
       }
     }
   ],
@@ -8200,5 +8509,19 @@
     "Airport service is advertised 12:45–14:30 daily, one way to airport; individual departures unconfirmed.",
     "Final 21:45 pickup has on-request hotel drop-off; intermediate times unconfirmed.",
     "Red Shuttle PDF is a third-party mirror dated 2026-09-01; current official publication and holiday exceptions could not be independently confirmed."
+  ],
+  "serviceWindows": [
+    {
+      "id": "donki-airport-daily",
+      "routeId": "donki-airport",
+      "fromStopId": "donki",
+      "toStopId": "airport",
+      "calendarId": "daily",
+      "start": "12:45",
+      "end": "14:30",
+      "fareUSD": 5,
+      "freeThroughAge": 5,
+      "sourceId": "donki-access"
+    }
   ]
 }
