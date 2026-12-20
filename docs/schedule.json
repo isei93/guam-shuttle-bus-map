@@ -1,0 +1,8527 @@
+{
+  "version": 1,
+  "timeZone": "Pacific/Guam",
+  "reviewed": "2026-12-19",
+  "sources": [
+    {
+      "id": "donki-access",
+      "url": "https://www.villageofdonki.com/access/",
+      "image": "https://www.villageofdonki.com/assets/img/access/202510_shuttle_bus.jpg"
+    },
+    {
+      "id": "red-timetable",
+      "url": "https://guamredshuttle.com/article/timetable_en?lng=en-US"
+    },
+    {
+      "id": "red-map",
+      "url": "https://guamredshuttle.com/article/routemap_en?lng=en-US"
+    },
+    {
+      "id": "red-pdf-mirror",
+      "url": "https://www.coconuts-shin.com/pg/guam/lamlam/timetable_en.pdf",
+      "status": "third-party-mirror",
+      "effectiveFrom": "2026-09-01"
+    },
+    {
+      "id": "red-official-home",
+      "url": "https://guamredshuttle.com/?lng=en-US"
+    },
+    {
+      "id": "red-japanese-pdf",
+      "url": "https://www.coconuts-shin.com/pg/guam/lamlam/timetable_jp.pdf",
+      "status": "third-party-mirror"
+    },
+    {
+      "id": "red-english-pdf",
+      "url": "https://coconuts-shin.com/pg/guam/lamlam/timetable_en.pdf",
+      "status": "third-party-mirror"
+    }
+  ],
+  "operators": [
+    {
+      "id": "donki",
+      "name": "Village of DONKI",
+      "status": "transcribed"
+    },
+    {
+      "id": "red",
+      "name": "Guam Red Shuttle",
+      "status": "mirror-provisional"
+    }
+  ],
+  "calendars": [
+    {
+      "id": "mon-sat",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    },
+    {
+      "id": "sun",
+      "days": [
+        0
+      ]
+    },
+    {
+      "id": "red-mon-sat",
+      "days": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "startDate": "2026-09-01"
+    },
+    {
+      "id": "red-sun",
+      "days": [
+        0
+      ],
+      "startDate": "2026-09-01"
+    },
+    {
+      "id": "red-wed",
+      "days": [
+        3
+      ],
+      "startDate": "2026-09-01"
+    },
+    {
+      "id": "red-sat",
+      "days": [
+        6
+      ],
+      "startDate": "2026-09-01"
+    },
+    {
+      "id": "daily",
+      "days": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "donki-loop",
+      "operatorId": "donki",
+      "name": "DONKI hotel shuttle",
+      "sourceId": "donki-access",
+      "status": "transcribed"
+    },
+    {
+      "id": "red-north",
+      "operatorId": "red",
+      "name": "Tumon northbound",
+      "status": "mirror-provisional",
+      "direction": "Micronesia Mall",
+      "sourceId": "red-pdf-mirror"
+    },
+    {
+      "id": "red-south",
+      "operatorId": "red",
+      "name": "Tumon southbound",
+      "status": "mirror-provisional",
+      "direction": "Guam Premier Outlets",
+      "sourceId": "red-pdf-mirror"
+    },
+    {
+      "id": "red-shopping",
+      "operatorId": "red",
+      "name": "Shopping Mall Shuttle",
+      "status": "mirror-provisional",
+      "direction": "Shopping loop",
+      "sourceId": "red-pdf-mirror"
+    },
+    {
+      "id": "red-night",
+      "operatorId": "red",
+      "name": "Chamorro Village Night Market",
+      "status": "mirror-provisional",
+      "direction": "Chamorro Village / hotels",
+      "sourceId": "red-pdf-mirror"
+    },
+    {
+      "id": "red-flea",
+      "operatorId": "red",
+      "name": "Flea Market Shuttle",
+      "status": "mirror-provisional",
+      "direction": "Flea Market / hotels",
+      "sourceId": "red-pdf-mirror"
+    },
+    {
+      "id": "red-lovers",
+      "operatorId": "red",
+      "name": "Two Lovers Point Sunday Shuttle",
+      "status": "mirror-provisional",
+      "direction": "Two Lovers Point / Micronesia Mall",
+      "sourceId": "red-pdf-mirror"
+    },
+    {
+      "id": "donki-airport",
+      "operatorId": "donki",
+      "name": "DONKI airport shuttle",
+      "direction": "Guam International Airport",
+      "sourceId": "donki-access",
+      "status": "service-window"
+    }
+  ],
+  "stops": [
+    {
+      "id": "donki",
+      "name": "Village of DONKI",
+      "position": [
+        13.4921888,
+        144.7932553
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 1329169522,
+        "displayName": "Village of Donki, South Marine Corps Drive, Tamuning, Tamuning Municipality, Guam, 96911, United States"
+      },
+      "names": {
+        "zh-CN": "唐吉诃德村",
+        "zh-TW": "唐吉訶德村",
+        "en": "Village of DONKI",
+        "ja": "ドンキ村",
+        "ko": "돈키 빌리지"
+      }
+    },
+    {
+      "id": "nikko",
+      "name": "Nikko",
+      "position": [
+        13.5222277,
+        144.8045502
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277935145,
+        "displayName": "Hotel Nikko Guam, 245, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "日航酒店",
+        "zh-TW": "日航飯店",
+        "en": "Hotel Nikko",
+        "ja": "ホテル日航",
+        "ko": "호텔 닛코"
+      }
+    },
+    {
+      "id": "tsubaki",
+      "name": "Tsubaki",
+      "position": [
+        13.5214913,
+        144.8059738
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 9718459192,
+        "displayName": "The Tsubaki Tower, Beach Access, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "椿塔酒店",
+        "zh-TW": "椿塔飯店",
+        "en": "The Tsubaki Tower",
+        "ja": "ツバキタワー",
+        "ko": "츠바키 타워"
+      }
+    },
+    {
+      "id": "lotte",
+      "name": "Lotte",
+      "position": [
+        13.5202813,
+        144.8071649
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 856517994,
+        "displayName": "Lotte Hotel, 185, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "乐天酒店",
+        "zh-TW": "樂天飯店",
+        "en": "Lotte Hotel",
+        "ja": "ロッテホテル",
+        "ko": "롯데 호텔"
+      }
+    },
+    {
+      "id": "westin",
+      "name": "Westin",
+      "position": [
+        13.5178309,
+        144.8066525
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277934901,
+        "displayName": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "威斯汀酒店",
+        "zh-TW": "威斯汀飯店",
+        "en": "Westin",
+        "ja": "ウェスティン",
+        "ko": "웨스틴"
+      }
+    },
+    {
+      "id": "dusit",
+      "name": "Dusit Place",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "杜喜广场",
+        "zh-TW": "杜喜廣場",
+        "en": "Dusit Place",
+        "ja": "デュシットプレイス",
+        "ko": "두짓 플레이스"
+      }
+    },
+    {
+      "id": "hyatt",
+      "name": "Hyatt Regency",
+      "position": [
+        13.512907,
+        144.8048999
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277934859,
+        "displayName": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "凯悦酒店",
+        "zh-TW": "凱悅飯店",
+        "en": "Hyatt Regency",
+        "ja": "ハイアットリージェンシー",
+        "ko": "하얏트 리젠시"
+      }
+    },
+    {
+      "id": "tumon-bay",
+      "name": "Tumon Bay Center",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "杜梦湾中心",
+        "zh-TW": "杜夢灣中心",
+        "en": "Tumon Bay Center",
+        "ja": "タモンベイセンター",
+        "ko": "투몬 베이 센터"
+      }
+    },
+    {
+      "id": "holiday",
+      "name": "Holiday Resort",
+      "position": [
+        13.5069987,
+        144.8005854
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 1273177512,
+        "displayName": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "假日度假村",
+        "zh-TW": "假日度假村",
+        "en": "Holiday Resort",
+        "ja": "ホリデーリゾート",
+        "ko": "홀리데이 리조트"
+      }
+    },
+    {
+      "id": "pic",
+      "name": "PIC",
+      "position": [
+        13.5028579,
+        144.7930797
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 149524158,
+        "displayName": "Pacific Islands Club: Oceana Tower I, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "太平洋岛屿俱乐部",
+        "zh-TW": "太平洋島嶼俱樂部",
+        "en": "Pacific Islands Club",
+        "ja": "パシフィックアイランドクラブ",
+        "ko": "퍼시픽 아일랜즈 클럽"
+      }
+    },
+    {
+      "id": "hilton",
+      "name": "Hilton",
+      "position": [
+        13.5059035,
+        144.7858046
+      ],
+      "positionStatus": "osm-place-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 289490593,
+        "displayName": "Hilton Guam Resort & Spa, 202, Hilton Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "希尔顿酒店",
+        "zh-TW": "希爾頓飯店",
+        "en": "Hilton Guam",
+        "ja": "ヒルトングアム",
+        "ko": "힐튼 괌"
+      }
+    },
+    {
+      "id": "red-1",
+      "name": "Hotel Nikko",
+      "position": [
+        13.5222277,
+        144.8045502
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277935145,
+        "displayName": "Hotel Nikko Guam, 245, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "日航酒店",
+        "zh-TW": "日航飯店",
+        "en": "Hotel Nikko",
+        "ja": "ホテル日航",
+        "ko": "호텔 닛코"
+      }
+    },
+    {
+      "id": "red-2",
+      "name": "Lotte Hotel Guam",
+      "position": [
+        13.5202813,
+        144.8071649
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 856517994,
+        "displayName": "Lotte Hotel, 185, Gun Beach Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "关岛乐天酒店",
+        "zh-TW": "關島樂天飯店",
+        "en": "Lotte Hotel Guam",
+        "ja": "ロッテホテルグアム",
+        "ko": "롯데 호텔 괌"
+      }
+    },
+    {
+      "id": "red-3",
+      "name": "Westin / Reef Hotel",
+      "position": [
+        13.5178309,
+        144.8066525
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277934901,
+        "displayName": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "威斯汀 / 礁石酒店",
+        "zh-TW": "威斯汀 / 礁石飯店",
+        "en": "Westin / Reef Hotel",
+        "ja": "ウェスティン / リーフホテル",
+        "ko": "웨스틴 / 리프 호텔"
+      }
+    },
+    {
+      "id": "red-4",
+      "name": "Dusit Beach / Dusit Place Tumon Bay",
+      "position": [
+        13.5150749,
+        144.8054516
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277934800,
+        "displayName": "Dusit Beach Resort Guam, 1255, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "杜喜海滩 / 杜喜广场",
+        "zh-TW": "杜喜海灘 / 杜喜廣場",
+        "en": "Dusit Beach / Dusit Place Tumon Bay",
+        "ja": "デュシットビーチ / デュシットプレイス",
+        "ko": "두짓 비치 / 두짓 플레이스"
+      }
+    },
+    {
+      "id": "red-5",
+      "name": "Sandcastle / Hyatt Regency",
+      "position": [
+        13.512907,
+        144.8048999
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277934859,
+        "displayName": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "Sandcastle / 凯悦酒店",
+        "zh-TW": "Sandcastle / 凱悅飯店",
+        "en": "Sandcastle / Hyatt Regency",
+        "ja": "サンドキャッスル / ハイアット",
+        "ko": "샌드캐슬 / 하얏트"
+      }
+    },
+    {
+      "id": "red-6",
+      "name": "Across Tumon Sands Plaza",
+      "position": [
+        13.5096479,
+        144.8055472
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 256252073,
+        "displayName": "Tumon Sands Plaza, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "杜梦金沙广场对面",
+        "zh-TW": "杜夢金沙廣場對面",
+        "en": "Across Tumon Sands Plaza",
+        "ja": "タモンサンズプラザ向かい",
+        "ko": "투몬 샌즈 플라자 건너편"
+      }
+    },
+    {
+      "id": "red-7",
+      "name": "Holiday Resort / Crowne Plaza",
+      "position": [
+        13.5069987,
+        144.8005854
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 1273177512,
+        "displayName": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "假日度假村 / 皇冠假日",
+        "zh-TW": "假日度假村 / 皇冠假日",
+        "en": "Holiday Resort / Crowne Plaza",
+        "ja": "ホリデーリゾート / クラウンプラザ",
+        "ko": "홀리데이 리조트 / 크라운 플라자"
+      }
+    },
+    {
+      "id": "red-8",
+      "name": "Pacific Islands Club",
+      "position": [
+        13.5028579,
+        144.7930797
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 149524158,
+        "displayName": "Pacific Islands Club: Oceana Tower I, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "太平洋岛屿俱乐部",
+        "zh-TW": "太平洋島嶼俱樂部",
+        "en": "Pacific Islands Club",
+        "ja": "パシフィックアイランドクラブ",
+        "ko": "퍼시픽 아일랜즈 클럽"
+      }
+    },
+    {
+      "id": "red-9",
+      "name": "Ypao Park / Guam Visitors Bureau",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "伊帕欧公园 / 关岛游客局",
+        "zh-TW": "伊帕歐公園 / 關島遊客局",
+        "en": "Ypao Park / Guam Visitors Bureau",
+        "ja": "イパオ公園 / グアム政府観光局",
+        "ko": "이파오 공원 / 괌 관광청"
+      }
+    },
+    {
+      "id": "red-10",
+      "name": "Hilton Guam",
+      "position": [
+        13.5059035,
+        144.7858046
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 289490593,
+        "displayName": "Hilton Guam Resort & Spa, 202, Hilton Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "关岛希尔顿",
+        "zh-TW": "關島希爾頓",
+        "en": "Hilton Guam",
+        "ja": "ヒルトングアム",
+        "ko": "힐튼 괌"
+      }
+    },
+    {
+      "id": "red-11",
+      "name": "Rihga Royal Laguna",
+      "position": [
+        13.4971293,
+        144.7711549
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 856530187,
+        "displayName": "Rihga Royal Laguna Guam Resort, 470, Fahrenholt Avenue, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "皇家拉古纳丽嘉酒店",
+        "zh-TW": "皇家拉古納麗嘉飯店",
+        "en": "Rihga Royal Laguna",
+        "ja": "リーガロイヤルラグーナ",
+        "ko": "리가 로얄 라구나"
+      }
+    },
+    {
+      "id": "red-12",
+      "name": "Hoshino Resorts Risonare Guam",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "星野度假村关岛里索纳雷",
+        "zh-TW": "星野度假村關島里索納雷",
+        "en": "Hoshino Resorts Risonare Guam",
+        "ja": "星野リゾート リゾナーレグアム",
+        "ko": "호시노 리조트 리조나레 괌"
+      }
+    },
+    {
+      "id": "red-13",
+      "name": "Guam Premier Outlets",
+      "position": [
+        13.4895317,
+        144.7816875
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 32226269,
+        "displayName": "Guam Premier Outlets, Tamuning Municipality, Guam, United States"
+      },
+      "names": {
+        "zh-CN": "关岛奥特莱斯",
+        "zh-TW": "關島暢貨中心",
+        "en": "Guam Premier Outlets",
+        "ja": "グアムプレミアアウトレット",
+        "ko": "괌 프리미어 아울렛"
+      }
+    },
+    {
+      "id": "red-14",
+      "name": "Across Pacific Island Club",
+      "position": [
+        13.5028579,
+        144.7930797
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 149524158,
+        "displayName": "Pacific Islands Club: Oceana Tower I, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "太平洋岛屿俱乐部对面",
+        "zh-TW": "太平洋島嶼俱樂部對面",
+        "en": "Across Pacific Island Club",
+        "ja": "PIC向かい",
+        "ko": "PIC 건너편"
+      }
+    },
+    {
+      "id": "red-16",
+      "name": "Across Holiday Resort / Crowne Plaza",
+      "position": [
+        13.5069987,
+        144.8005854
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 1273177512,
+        "displayName": "Holiday Resort & Spa Guam, Frank H Cushing Way, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "假日度假村 / 皇冠假日对面",
+        "zh-TW": "假日度假村 / 皇冠假日對面",
+        "en": "Across Holiday Resort / Crowne Plaza",
+        "ja": "ホリデーリゾート / クラウンプラザ向かい",
+        "ko": "홀리데이 리조트 / 크라운 플라자 건너편"
+      }
+    },
+    {
+      "id": "red-17",
+      "name": "Acanta Mall / Grand Plaza",
+      "position": [
+        13.5072728,
+        144.8031955
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 4889015725,
+        "displayName": "Acanta Mall;Triple Shot Coffee, Tun Jonquin Santos Street, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "Acanta 商场 / 大广场",
+        "zh-TW": "Acanta 商場 / 大廣場",
+        "en": "Acanta Mall / Grand Plaza",
+        "ja": "アカンタモール / グランドプラザ",
+        "ko": "아칸타 몰 / 그랜드 플라자"
+      }
+    },
+    {
+      "id": "red-19",
+      "name": "Across Hyatt Regency",
+      "position": [
+        13.512907,
+        144.8048999
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277934859,
+        "displayName": "Hyatt Regency Guam, 1155, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "凯悦酒店对面",
+        "zh-TW": "凱悅飯店對面",
+        "en": "Across Hyatt Regency",
+        "ja": "ハイアット向かい",
+        "ko": "하얏트 건너편"
+      }
+    },
+    {
+      "id": "red-21",
+      "name": "JP Superstore",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "JP 百货",
+        "zh-TW": "JP 百貨",
+        "en": "JP Superstore",
+        "ja": "JPスーパーストア",
+        "ko": "JP 슈퍼스토어"
+      }
+    },
+    {
+      "id": "red-22",
+      "name": "Micronesia Mall",
+      "position": [
+        13.520424,
+        144.8175227
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 32524264,
+        "displayName": "Micronesia Mall, Marine Corps Drive, Dededo Municipality, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "密克罗尼西亚购物中心",
+        "zh-TW": "密克羅尼西亞購物中心",
+        "en": "Micronesia Mall",
+        "ja": "マイクロネシアモール",
+        "ko": "마이크로네시아 몰"
+      }
+    },
+    {
+      "id": "red-23",
+      "name": "Across Westin / Pacific Place",
+      "position": [
+        13.5178309,
+        144.8066525
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 277934901,
+        "displayName": "The Westin Resort Guam, 105, Pale San Vitores Road, Tamuning, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "威斯汀 / 太平洋广场对面",
+        "zh-TW": "威斯汀 / 太平洋廣場對面",
+        "en": "Across Westin / Pacific Place",
+        "ja": "ウェスティン / パシフィックプレイス向かい",
+        "ko": "웨스틴 / 퍼시픽 플레이스 건너편"
+      }
+    },
+    {
+      "id": "red-24",
+      "name": "The Beach",
+      "position": [
+        13.524249,
+        144.8040847
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 4876063857,
+        "displayName": "The Beach Bar & Grill, Path to Gun Beach, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "The Beach",
+        "zh-TW": "The Beach",
+        "en": "The Beach",
+        "ja": "ザ・ビーチ",
+        "ko": "더 비치"
+      }
+    },
+    {
+      "id": "red-25",
+      "name": "Kmart",
+      "position": [
+        13.5001249,
+        144.799998
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 32528271,
+        "displayName": "Kmart, West Harmon Industrial Park Road, East Harmon, Tamuning Municipality, Guam, 96913, United States"
+      },
+      "names": {
+        "zh-CN": "Kmart 超市",
+        "zh-TW": "Kmart 超市",
+        "en": "Kmart",
+        "ja": "Kマート",
+        "ko": "K마트"
+      }
+    },
+    {
+      "id": "red-26",
+      "name": "Don Don Donki Guam",
+      "position": [
+        13.4921888,
+        144.7932553
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 1329169522,
+        "displayName": "Village of Donki, South Marine Corps Drive, Tamuning, Tamuning Municipality, Guam, 96911, United States"
+      },
+      "names": {
+        "zh-CN": "关岛唐吉诃德",
+        "zh-TW": "關島唐吉訶德",
+        "en": "Don Don Donki Guam",
+        "ja": "ドンドンドンキグアム",
+        "ko": "돈돈돈키 괌"
+      }
+    },
+    {
+      "id": "red-1A",
+      "name": "The Tsubaki Tower",
+      "position": [
+        13.5214913,
+        144.8059738
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 9718459192,
+        "displayName": "The Tsubaki Tower, Beach Access, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "椿塔酒店",
+        "zh-TW": "椿塔飯店",
+        "en": "The Tsubaki Tower",
+        "ja": "ツバキタワー",
+        "ko": "츠바키 타워"
+      }
+    },
+    {
+      "id": "red-market",
+      "name": "Chamorro Village",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "查莫洛村",
+        "zh-TW": "查莫洛村",
+        "en": "Chamorro Village",
+        "ja": "チャモロビレッジ",
+        "ko": "차모로 빌리지"
+      }
+    },
+    {
+      "id": "red-flea",
+      "name": "Dededo Flea Market",
+      "position": [
+        13.5148408,
+        144.835525
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "way",
+        "osmId": 32198194,
+        "displayName": "Dededo Flea Market, Marine Corps Drive, Dededo Municipality, Tamuning Municipality, Guam, 96929, United States"
+      },
+      "names": {
+        "zh-CN": "迪德多跳蚤市场",
+        "zh-TW": "迪德多跳蚤市場",
+        "en": "Dededo Flea Market",
+        "ja": "デデド朝市",
+        "ko": "데데도 벼룩시장"
+      }
+    },
+    {
+      "id": "red-lovers",
+      "name": "Two Lovers Point",
+      "position": [
+        13.535316,
+        144.802512
+      ],
+      "positionStatus": "osm-landmark-approximate",
+      "positionSource": {
+        "osmType": "node",
+        "osmId": 2133106594,
+        "displayName": "Two Lovers Leap, Two Lovers Point Road, Tamuning, Tamuning Municipality, Guam, 96912, United States"
+      },
+      "names": {
+        "zh-CN": "恋人岬",
+        "zh-TW": "戀人岬",
+        "en": "Two Lovers Point",
+        "ja": "恋人岬",
+        "ko": "사랑의 절벽"
+      }
+    },
+    {
+      "id": "airport",
+      "name": "Guam International Airport",
+      "position": null,
+      "positionStatus": "unverified",
+      "names": {
+        "zh-CN": "关岛国际机场",
+        "zh-TW": "關島國際機場",
+        "en": "Guam International Airport",
+        "ja": "グアム国際空港",
+        "ko": "괌 국제공항"
+      }
+    }
+  ],
+  "trips": [
+    {
+      "id": "mon-sat-10",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "10:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "10:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "10:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "10:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "10:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "10:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "10:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "10:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "10:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "10:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "10:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-11",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "11:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "11:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "11:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "11:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "11:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "11:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "11:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "11:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "11:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "11:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "11:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "11:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-12",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "12:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "12:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "12:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "12:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "12:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "12:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "12:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "12:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "12:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "12:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "12:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "12:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-13",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "13:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "13:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "13:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "13:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "13:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "13:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "13:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "13:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "13:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "13:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "13:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "13:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-14",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "14:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "14:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "14:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "14:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "14:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "14:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "14:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "14:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "14:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "14:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "14:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "14:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-15",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "15:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "15:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "15:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "15:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "15:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "15:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "15:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "15:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "15:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "15:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "15:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "15:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-16",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "16:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "16:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "16:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "16:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "16:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "16:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "16:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "16:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "16:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "16:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "16:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "16:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-17",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "17:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "17:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "17:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "17:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "17:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "17:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "17:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "17:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "17:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "17:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "17:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "17:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-18",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "18:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "18:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "18:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "18:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "18:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "18:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "18:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "18:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "18:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "18:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "18:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "18:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-19",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "19:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "19:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "19:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "19:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "19:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "19:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "19:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "19:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "19:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "19:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "19:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "19:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-20",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "20:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "20:30"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "20:31"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "20:32"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "20:33"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "20:35"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "20:36"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "20:37"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "20:39"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "20:41"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "20:45"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "20:55"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-21",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "21:00"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "21:20"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "21:23"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "21:29"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "21:31"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "21:41"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "mon-sat-last",
+      "routeId": "donki-loop",
+      "calendarId": "mon-sat",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "21:45"
+        }
+      ],
+      "notes": "Last pickup 21:45. Inform driver of hotel for drop-off."
+    },
+    {
+      "id": "sun-10",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "10:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "10:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "10:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "10:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "10:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "10:28"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "10:29"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "10:31"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "10:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "10:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "11:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-11",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "11:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "11:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "11:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "11:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "11:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "11:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "11:28"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "11:29"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "11:31"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "11:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "11:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "12:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-12",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "12:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "12:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "12:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "12:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "12:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "12:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "12:28"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "12:29"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "12:31"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "12:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "12:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "13:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-13",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "13:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "13:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "13:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "13:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "13:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "13:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "13:28"
+        },
+        {
+          "stopId": "tumon-bay",
+          "type": "departure",
+          "time": "13:29"
+        },
+        {
+          "stopId": "holiday",
+          "type": "departure",
+          "time": "13:31"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "13:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "13:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "14:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-14",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "14:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "14:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "14:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "14:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "14:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "14:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "14:28"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "14:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "14:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "15:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-15",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "15:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "15:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "15:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "15:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "15:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "15:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "15:28"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "15:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "15:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "16:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-16",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "16:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "16:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "16:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "16:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "16:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "16:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "16:28"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "16:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "16:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "17:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-17",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "17:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "17:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "17:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "17:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "17:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "17:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "17:28"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "17:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "17:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "18:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-18",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "18:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "18:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "18:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "18:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "18:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "18:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "18:28"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "18:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "18:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "19:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-19",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "19:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "19:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "19:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "19:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "19:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "19:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "19:28"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "19:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "19:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "20:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-20",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "20:00"
+        },
+        {
+          "stopId": "nikko",
+          "type": "departure",
+          "time": "20:22"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "20:23"
+        },
+        {
+          "stopId": "lotte",
+          "type": "departure",
+          "time": "20:24"
+        },
+        {
+          "stopId": "westin",
+          "type": "departure",
+          "time": "20:25"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "20:27"
+        },
+        {
+          "stopId": "hyatt",
+          "type": "departure",
+          "time": "20:28"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "20:43"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "20:47"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "21:00"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-21",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "21:00"
+        },
+        {
+          "stopId": "tsubaki",
+          "type": "departure",
+          "time": "21:20"
+        },
+        {
+          "stopId": "dusit",
+          "type": "departure",
+          "time": "21:23"
+        },
+        {
+          "stopId": "pic",
+          "type": "departure",
+          "time": "21:33"
+        },
+        {
+          "stopId": "hilton",
+          "type": "departure",
+          "time": "21:35"
+        },
+        {
+          "stopId": "donki",
+          "type": "arrival",
+          "time": "21:45"
+        }
+      ],
+      "notes": ""
+    },
+    {
+      "id": "sun-last",
+      "routeId": "donki-loop",
+      "calendarId": "sun",
+      "calls": [
+        {
+          "stopId": "donki",
+          "type": "departure",
+          "time": "21:45"
+        }
+      ],
+      "notes": "Last pickup 21:45. Inform driver of hotel for drop-off."
+    },
+    {
+      "id": "red-p1-1",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-12",
+          "time": "09:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "09:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "09:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "09:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "09:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "09:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "09:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "09:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "09:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "09:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "09:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "09:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "09:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "10:04",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-2",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-12",
+          "time": "09:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "09:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "10:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "10:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "10:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "10:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "10:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "10:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "10:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "10:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "10:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "10:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "10:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "10:49",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-3",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "10:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "10:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "10:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "10:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "10:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "11:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "11:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "11:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "11:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "11:14",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "11:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "11:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "11:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "11:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "11:34",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-4",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "11:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "11:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "11:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "11:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "11:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "11:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "11:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "11:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "11:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "12:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "12:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "12:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "12:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "12:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "12:22",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-5",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "12:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "12:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "12:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "12:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "12:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "13:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "13:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "13:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "13:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "13:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "13:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "13:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "13:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "13:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "13:37",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-6",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "13:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "13:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "13:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "13:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "13:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "13:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "13:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "13:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "13:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "14:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "14:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "14:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "14:22",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-7",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "14:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "14:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "14:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "14:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "14:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "14:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "14:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "14:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "14:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "14:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "14:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "14:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "15:07",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-8",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "14:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "14:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "14:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "15:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "15:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "15:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "15:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "15:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "15:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "15:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "15:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "15:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "15:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "15:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "15:52",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-9",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "15:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "15:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "15:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "15:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "15:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "16:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "16:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "16:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "16:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "16:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "16:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "16:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "16:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "16:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "16:37",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-10",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "16:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "16:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "16:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "16:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "16:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "16:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "16:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "16:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "16:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "17:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "17:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "17:22",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-11",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "17:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "17:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "17:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "17:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "17:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "17:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "17:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "17:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "17:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "17:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "17:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "18:07",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-12",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "17:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "17:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "17:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "18:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "18:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "18:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "18:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "18:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "18:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "18:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "18:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "18:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "18:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "18:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "18:52",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-13",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "18:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "18:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "18:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "18:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "18:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "19:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "19:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "19:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "19:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "19:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "19:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "19:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "19:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "19:37",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-14",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "19:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "19:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "19:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "19:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "19:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "19:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "19:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "19:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "19:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "20:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "20:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "20:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "20:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "20:19",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-15",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "20:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "20:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "20:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "20:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "20:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "20:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "21:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "21:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "21:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "21:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "21:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "21:12",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "21:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "21:14",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p1-16",
+      "routeId": "red-north",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "21:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "21:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "21:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "21:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "21:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "21:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "21:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "21:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "21:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "21:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "21:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "21:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "21:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "21:49",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 1,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-1",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-12",
+          "time": "09:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "09:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "09:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "09:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "09:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "09:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "09:42",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "09:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "09:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "09:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "09:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "09:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "10:03",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-2",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-12",
+          "time": "09:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "09:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "10:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "10:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "10:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "10:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "10:27",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "10:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "10:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "10:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "10:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "10:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "10:48",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-3",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "10:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "10:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "10:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "10:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "10:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "11:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "11:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "11:12",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "11:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "11:14",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "11:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "11:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "11:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "11:33",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-4",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "11:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "11:27",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "11:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "11:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "11:42",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "11:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "11:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "11:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "12:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "12:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "12:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "12:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "12:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "12:20",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-5",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "12:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "12:12",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "12:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "12:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "12:27",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "12:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "12:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "12:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "12:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "12:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "12:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "12:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "12:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "13:05",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-6",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "13:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "13:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "13:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "13:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "13:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "13:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "14:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "14:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "14:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "14:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "14:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "14:25",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-7",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "14:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "14:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "14:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "14:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "14:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "14:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "14:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "14:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "14:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "14:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "15:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "15:10",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-8",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "14:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "15:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "15:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "15:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "15:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "15:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "15:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "15:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "15:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "15:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "15:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "15:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "15:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "15:55",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-9",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "15:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "15:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "15:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "15:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "16:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "16:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "16:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "16:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "16:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "16:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "16:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "16:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "16:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "16:40",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-10",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "16:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "16:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "16:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "16:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "16:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "16:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "17:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "17:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "17:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "17:25",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-11",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "17:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "17:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "17:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "17:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "17:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "17:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "17:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "17:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "18:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "18:10",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-12",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "18:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "18:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "18:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "18:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "18:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "18:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "19:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "19:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "19:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "19:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "19:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "19:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "19:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "19:25",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-13",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "19:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "19:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "19:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "19:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "19:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "19:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "19:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "19:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "19:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "19:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "19:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "20:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "20:10",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p2-14",
+      "routeId": "red-north",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "19:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "20:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "20:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "20:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "20:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "20:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "20:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "20:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "20:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "20:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "20:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "20:40",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 2,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-1",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-23",
+          "time": "09:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "09:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "09:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "09:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "09:42",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "09:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "09:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "09:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "09:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "09:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "09:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "09:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "10:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "10:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "10:17",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-2",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "10:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "10:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "10:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "10:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "10:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "10:27",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "10:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "10:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "10:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "10:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "10:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "10:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "10:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "10:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "10:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "11:02",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-3",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "11:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "11:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "11:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "11:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "11:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "11:12",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "11:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "11:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "11:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "11:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "11:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "11:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "11:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "11:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "11:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "11:47",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-4",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "11:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "11:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "11:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "11:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "11:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "11:57",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "12:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "12:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "12:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "12:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "12:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "12:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "12:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "12:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "12:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "12:32",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-5",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "13:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "13:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "13:14",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "13:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "13:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "13:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "13:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "13:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "13:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "13:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "13:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "13:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "13:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "13:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "13:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "13:52",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-6",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "13:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "13:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "13:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "14:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "14:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "14:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "14:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "14:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "14:14",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "14:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "14:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "14:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "14:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "14:37",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-7",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "14:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "14:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "14:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "14:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "14:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "14:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "14:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "14:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "14:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "15:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "15:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "15:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "15:14",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "15:22",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-8",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "15:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "15:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "15:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "15:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "15:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "15:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "15:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "15:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "15:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "15:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "15:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "15:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "15:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "15:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "15:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "16:07",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-9",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "16:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "16:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-24",
+          "time": "16:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "16:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "16:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "16:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "16:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "16:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "16:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "16:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "16:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "16:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "16:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "16:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "16:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "16:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "16:54",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-10",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "16:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "16:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-24",
+          "time": "17:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "17:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "17:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "17:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "17:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "17:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "17:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "17:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "17:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "17:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "17:39",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-11",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "17:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "17:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-24",
+          "time": "17:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "17:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "17:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "17:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "17:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "18:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "18:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "18:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "18:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "18:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "18:24",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-12",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "18:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "18:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-24",
+          "time": "18:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "18:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "18:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "18:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "18:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "18:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "18:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "18:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "18:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "18:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "18:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "18:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "18:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "19:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "19:09",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-13",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "19:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "19:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-24",
+          "time": "19:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "19:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "19:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "19:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "19:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "19:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "19:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "19:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "19:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "19:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "19:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "19:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "19:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "19:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "19:54",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-14",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "20:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "20:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-24",
+          "time": "20:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "20:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "20:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "20:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "20:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "20:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "20:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "20:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "20:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "20:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "20:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "20:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "20:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "20:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "20:54",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p3-15",
+      "routeId": "red-south",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "20:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "20:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-24",
+          "time": "21:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "21:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "21:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "21:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "21:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "21:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "21:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "21:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "21:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "21:16",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "21:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "21:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "21:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "21:31",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 3,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-1",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-23",
+          "time": "09:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "09:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "09:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "09:41",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "09:42",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "09:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "09:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "09:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "09:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "09:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "09:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "09:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "10:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "10:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "10:17",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-2",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "10:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "10:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "10:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "10:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "10:26",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "10:27",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "10:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "10:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "10:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "10:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "10:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "10:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "10:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "10:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "10:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "11:02",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-3",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "11:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "11:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "11:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "11:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "11:11",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "11:12",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "11:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "11:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "11:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "11:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "11:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "11:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "11:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "11:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "11:39",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "11:47",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-4",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "11:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "11:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "11:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "11:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "11:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "11:57",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "12:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "12:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "12:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "12:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "12:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "12:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "12:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "12:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "12:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "12:32",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-5",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "13:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "13:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "13:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "13:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "13:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "13:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "13:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "13:27",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "13:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "13:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "13:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "13:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "13:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "13:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "13:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "13:57",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-6",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "13:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "14:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "14:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "14:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "14:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "14:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "14:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "14:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "14:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "14:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "14:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "14:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "14:48",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-7",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "14:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "14:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "14:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "14:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "14:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "14:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "14:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "15:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "15:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "15:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "15:14",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "15:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "15:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "15:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "15:33",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-8",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "15:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "15:33",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "15:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "15:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "15:36",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "15:37",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "15:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "15:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "15:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "15:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "15:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "16:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "16:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "16:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "16:18",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-9",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "16:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "16:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "16:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "16:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "16:21",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "16:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "16:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "16:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "16:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "16:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "16:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "16:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "16:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "16:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "17:03",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-10",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "16:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "17:03",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "17:07",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "17:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "17:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "17:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "17:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "17:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "17:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "17:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "17:48",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-11",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "17:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "17:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "17:49",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "17:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "17:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "17:52",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "18:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "18:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "18:13",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "18:14",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "18:17",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "18:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "18:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "18:33",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-12",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "18:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "18:58",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "18:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "19:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "19:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "19:02",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "19:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "19:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "19:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "19:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "19:27",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "19:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "19:38",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "19:43",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-13",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "19:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "19:43",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "19:44",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "19:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "19:46",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "19:47",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "19:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "19:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "20:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "20:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "20:09",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "20:12",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "20:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "20:23",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p4-14",
+      "routeId": "red-south",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "20:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "20:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "20:29",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "20:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "20:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-3",
+          "time": "20:32",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "20:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "20:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "20:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "20:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-9",
+          "time": "20:54",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "20:57",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "21:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "21:08",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 4,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p5-1",
+      "routeId": "red-shopping",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "11:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "11:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "11:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "12:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "12:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "12:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "12:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "12:50",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 5,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p5-2",
+      "routeId": "red-shopping",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "13:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "13:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "13:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "13:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "13:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "14:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "14:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "14:15",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 5,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p5-3",
+      "routeId": "red-shopping",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "15:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "15:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "15:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "15:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "15:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "16:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "16:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "16:20",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 5,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p5-4",
+      "routeId": "red-shopping",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "16:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "16:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "17:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "17:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "17:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "17:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "17:55",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 5,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p5-5",
+      "routeId": "red-shopping",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "18:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "18:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "18:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "18:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "18:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "19:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "19:20",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 5,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p5-6",
+      "routeId": "red-shopping",
+      "calendarId": "red-mon-sat",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "19:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "19:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "19:50",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 5,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p6-1",
+      "routeId": "red-shopping",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "11:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "11:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "11:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "12:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "12:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "12:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "12:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "12:50",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 6,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p6-2",
+      "routeId": "red-shopping",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "13:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "13:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "13:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "13:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "13:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "14:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "14:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "14:15",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 6,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p6-3",
+      "routeId": "red-shopping",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "15:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "15:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "15:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "15:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "15:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "16:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "16:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "16:20",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 6,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p6-4",
+      "routeId": "red-shopping",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "16:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "16:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "17:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "17:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "17:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "17:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "17:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "17:55",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 6,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p6-5",
+      "routeId": "red-shopping",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "18:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "18:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "18:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "18:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "18:55",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:05",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "19:10",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-13",
+          "time": "19:20",
+          "type": "arrival"
+        }
+      ],
+      "sourcePage": 6,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-p6-6",
+      "routeId": "red-shopping",
+      "calendarId": "red-sun",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "19:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-26",
+          "time": "19:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-25",
+          "time": "19:40",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "19:50",
+          "type": "departure"
+        }
+      ],
+      "sourcePage": 6,
+      "notes": "Third-party mirror; verify with operator."
+    },
+    {
+      "id": "red-night-out-0",
+      "routeId": "red-night",
+      "calendarId": "red-wed",
+      "sourcePage": 7,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "17:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-market",
+          "time": "18:05",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-night-back-0",
+      "routeId": "red-night",
+      "calendarId": "red-wed",
+      "sourcePage": 7,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-market",
+          "time": "19:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "19:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "19:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "19:42",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "19:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "19:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "19:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "19:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "19:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "19:57",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "19:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "20:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "20:01",
+          "type": "departure"
+        }
+      ]
+    },
+    {
+      "id": "red-night-out-1",
+      "routeId": "red-night",
+      "calendarId": "red-wed",
+      "sourcePage": 7,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-13",
+          "time": "18:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-market",
+          "time": "18:50",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-night-back-1",
+      "routeId": "red-night",
+      "calendarId": "red-wed",
+      "sourcePage": 7,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-market",
+          "time": "20:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "20:30",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "20:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "20:42",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "20:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "20:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "20:51",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "20:53",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "20:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "20:57",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "20:59",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "21:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "21:01",
+          "type": "departure"
+        }
+      ]
+    },
+    {
+      "id": "red-flea-out",
+      "routeId": "red-flea",
+      "calendarId": "red-sat",
+      "sourcePage": 8,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-12",
+          "time": "05:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "05:48",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "05:56",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-14",
+          "time": "06:01",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-16",
+          "time": "06:04",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-17",
+          "time": "06:06",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-19",
+          "time": "06:08",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-21",
+          "time": "06:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "06:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "06:22",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "06:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "06:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-flea",
+          "time": "06:40",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-flea-back",
+      "routeId": "red-flea",
+      "calendarId": "red-sat",
+      "sourcePage": 8,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-flea",
+          "time": "08:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-23",
+          "time": "08:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1",
+          "time": "08:18",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-1A",
+          "time": "08:19",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-2",
+          "time": "08:20",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-4",
+          "time": "08:23",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-5",
+          "time": "08:24",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-6",
+          "time": "08:25",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-7",
+          "time": "08:28",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-8",
+          "time": "08:31",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-10",
+          "time": "08:34",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-11",
+          "time": "08:42",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-12",
+          "time": "08:45",
+          "type": "departure"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-out-0",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "10:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-lovers",
+          "time": "10:25",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-back-0",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-lovers",
+          "time": "11:15",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "11:35",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-out-1",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "11:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-lovers",
+          "time": "11:10",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-back-1",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-lovers",
+          "time": "12:00",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "12:20",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-out-2",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "11:45",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-lovers",
+          "time": "11:55",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-back-2",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-lovers",
+          "time": "12:50",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "13:10",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-out-3",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-22",
+          "time": "12:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-lovers",
+          "time": "12:45",
+          "type": "arrival"
+        }
+      ]
+    },
+    {
+      "id": "red-lovers-back-3",
+      "routeId": "red-lovers",
+      "calendarId": "red-sun",
+      "sourcePage": 9,
+      "notes": "Third-party mirror; verify with operator.",
+      "calls": [
+        {
+          "stopId": "red-lovers",
+          "time": "13:35",
+          "type": "departure"
+        },
+        {
+          "stopId": "red-22",
+          "time": "13:55",
+          "type": "arrival"
+        }
+      ]
+    }
+  ],
+  "exceptions": [
+    {
+      "date": "2026-12-24",
+      "calendarId": "red-mon-sat",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    },
+    {
+      "date": "2026-12-24",
+      "calendarId": "red-sun",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    },
+    {
+      "date": "2026-12-24",
+      "calendarId": "red-wed",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    },
+    {
+      "date": "2026-12-24",
+      "calendarId": "red-sat",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    },
+    {
+      "date": "2026-12-25",
+      "calendarId": "red-mon-sat",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    },
+    {
+      "date": "2026-12-25",
+      "calendarId": "red-sun",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    },
+    {
+      "date": "2026-12-25",
+      "calendarId": "red-wed",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    },
+    {
+      "date": "2026-12-25",
+      "calendarId": "red-sat",
+      "active": false,
+      "reason": "Regular times withheld pending confirmation of Christmas service notice."
+    }
+  ],
+  "limitations": [
+    "Official Red Shuttle page HTML was empty; Red trips are transcribed from a third-party mirrored branded PDF and remain provisional.",
+    "DONKI holiday exceptions are unconfirmed. Published weekly schedule may change.",
+    "Airport service is advertised 12:45–14:30 daily, one way to airport; individual departures unconfirmed.",
+    "Final 21:45 pickup has on-request hotel drop-off; intermediate times unconfirmed.",
+    "Red Shuttle PDF is a third-party mirror dated 2026-09-01; current official publication and holiday exceptions could not be independently confirmed."
+  ],
+  "serviceWindows": [
+    {
+      "id": "donki-airport-daily",
+      "routeId": "donki-airport",
+      "fromStopId": "donki",
+      "toStopId": "airport",
+      "calendarId": "daily",
+      "start": "12:45",
+      "end": "14:30",
+      "fareUSD": 5,
+      "freeThroughAge": 5,
+      "sourceId": "donki-access"
+    }
+  ]
+}
